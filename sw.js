@@ -26,7 +26,7 @@
    that ships changes. A rebuild that changes nothing keeps the name,
    and this file stays byte-identical, so an installed reader
    re-downloads nothing: there are no timestamps in here on purpose. */
-var CACHE = 'esl-8a63a934a8a7';
+var CACHE = 'esl-fe53891be713';
 
 /* THE INVARIANT ON THIS ORIGIN.
 
@@ -80,7 +80,7 @@ var HASHES = [
   '2bd5f4f379f6',
   'ac6ff71be952',
   'eca3cd7c62a0',
-  '843aabc8a43d',
+  '5e8e6f8c8d0e',
   '7660dac79c84',
   '0d6dccd7de43',
   '00eab2380084',

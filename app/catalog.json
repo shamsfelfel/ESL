@@ -1,7 +1,7 @@
 {
   "title": "English, A1+ to B2",
   "subtitle": "A guided course for one student, built to work offline.",
-  "generated": "2026-11-16",
+  "generated": "2026-12-24",
   "courses": [
     {
       "kind": "lesson",
@@ -2706,6 +2706,252 @@
             "file": "12-passage-slow.mp3",
             "bytes": 1459440,
             "seconds": 243.2
+          }
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "slug": "lesson-15",
+      "path": "lessons/lesson-15",
+      "number": 15,
+      "title": "Lesson 15 — Getting Used to a Chair",
+      "level": "B1+ → B2 (fifteenth step)",
+      "topic": "A first semester back in a lecture hall, and what the phone did better",
+      "time": "7 sessions, 50–60 minutes each",
+      "skills": "Listening → Reading → Vocabulary → Grammar → The news → Comprehension → Speaking → Writing",
+      "new": "used to for a habit that is over, be used to for what is normal now, and get used to for the change between them, each with its own form after it; I wish with the past for now, and with the past perfect for what is too late; remember, forget and regret, which take both to and -ing, added to the verb patterns of Lesson 13; and yoosta, the one sound that all three forms share, so that the next word has to tell you which one it is. Part 06 traces the figures again, and adds as of, up to and at least for a number that will not stay still. The passage is about 600 words (622), as in Lessons 13 and 14, and the question set is unchanged.",
+      "minutes": 340,
+      "bytes": 20255564,
+      "howToWork": [
+        "Play **01-passage.mp3** and listen twice with no text in front of you. Do not open the PDF yet.",
+        "Then work through the parts in number order. Part 04 is grammar and has no audio. Part 05 needs its audio more than any other part this week: three pieces of grammar share one sound, and only the next word tells you which one you heard.",
+        "**Part 06 is the news behind the passage**, as in Lessons 9 and 13. The people in the story are invented and the figures are not. Do it before the comprehension questions. If the subject is too close this week, leave the passage for another day: part 06 works on its own.",
+        "Open part 12, the answer key, only when parts 01 to 11 are finished. Answer the two questions at the end of part 11 honestly: the next lessons are written from them. The five games come days later, not the same evening."
+      ],
+      "games": [
+        {
+          "number": "14",
+          "slug": "crossword",
+          "title": "Crossword",
+          "minutes": 15,
+          "file": "14-crossword.html",
+          "bytes": 39509
+        },
+        {
+          "number": "15",
+          "slug": "word-search",
+          "title": "Word search",
+          "minutes": 10,
+          "file": "15-word-search.html",
+          "bytes": 25150
+        },
+        {
+          "number": "16",
+          "slug": "memory",
+          "title": "Memory pairs",
+          "minutes": 10,
+          "file": "16-memory.html",
+          "bytes": 15566
+        },
+        {
+          "number": "17",
+          "slug": "criss-cross",
+          "title": "Criss-cross, Arabic clues",
+          "minutes": 15,
+          "file": "17-criss-cross.html",
+          "bytes": 36053
+        },
+        {
+          "number": "18",
+          "slug": "cryptogram",
+          "title": "Cryptogram",
+          "minutes": 15,
+          "file": "18-cryptogram.html",
+          "bytes": 26597
+        }
+      ],
+      "whole": {
+        "pdf": {
+          "file": "00-lesson.pdf",
+          "bytes": 164733
+        },
+        "mp3": {
+          "file": "00-full-section.mp3",
+          "bytes": 6176304,
+          "seconds": 1029.4
+        }
+      },
+      "parts": [
+        {
+          "number": "01",
+          "slug": "passage",
+          "title": "Listening and reading: the passage",
+          "minutes": 20,
+          "pdf": {
+            "file": "01-passage.pdf",
+            "bytes": 36478
+          },
+          "mp3": {
+            "file": "01-passage.mp3",
+            "bytes": 3016224,
+            "seconds": 502.7
+          }
+        },
+        {
+          "number": "02",
+          "slug": "listening-questions",
+          "title": "Listening questions",
+          "minutes": 10,
+          "pdf": {
+            "file": "02-listening-questions.pdf",
+            "bytes": 21112
+          },
+          "mp3": {
+            "file": "02-listening-questions.mp3",
+            "bytes": 475056,
+            "seconds": 79.2
+          }
+        },
+        {
+          "number": "03",
+          "slug": "vocabulary",
+          "title": "Vocabulary and Lesson 13 recall",
+          "minutes": 35,
+          "pdf": {
+            "file": "03-vocabulary.pdf",
+            "bytes": 42540
+          },
+          "mp3": {
+            "file": "03-vocabulary.mp3",
+            "bytes": 2183328,
+            "seconds": 363.9
+          }
+        },
+        {
+          "number": "04",
+          "slug": "grammar-used-to",
+          "title": "Grammar: used to, be used to, get used to, and I wish",
+          "minutes": 50,
+          "pdf": {
+            "file": "04-grammar-used-to.pdf",
+            "bytes": 65303
+          }
+        },
+        {
+          "number": "05",
+          "slug": "used-to-and-yoosta",
+          "title": "Pronunciation: one yoosta, and the word after it",
+          "minutes": 20,
+          "pdf": {
+            "file": "05-used-to-and-yoosta.pdf",
+            "bytes": 37978
+          },
+          "mp3": {
+            "file": "05-used-to-and-yoosta.mp3",
+            "bytes": 1661904,
+            "seconds": 277.0
+          }
+        },
+        {
+          "number": "06",
+          "slug": "reading-the-news",
+          "title": "The news behind this passage",
+          "minutes": 30,
+          "pdf": {
+            "file": "06-reading-the-news.pdf",
+            "bytes": 45612
+          }
+        },
+        {
+          "number": "07",
+          "slug": "comprehension",
+          "title": "Comprehension",
+          "minutes": 45,
+          "pdf": {
+            "file": "07-comprehension.pdf",
+            "bytes": 34230
+          },
+          "mp3": {
+            "file": "07-comprehension.mp3",
+            "bytes": 2040624,
+            "seconds": 340.1
+          }
+        },
+        {
+          "number": "08",
+          "slug": "true-false",
+          "title": "True or false",
+          "minutes": 15,
+          "pdf": {
+            "file": "08-true-false.pdf",
+            "bytes": 17396
+          },
+          "mp3": {
+            "file": "08-true-false.mp3",
+            "bytes": 560016,
+            "seconds": 93.3
+          }
+        },
+        {
+          "number": "09",
+          "slug": "speaking",
+          "title": "Speaking",
+          "minutes": 25,
+          "pdf": {
+            "file": "09-speaking.pdf",
+            "bytes": 23341
+          },
+          "mp3": {
+            "file": "09-speaking.mp3",
+            "bytes": 1294992,
+            "seconds": 215.8
+          }
+        },
+        {
+          "number": "10",
+          "slug": "writing",
+          "title": "Writing",
+          "minutes": 35,
+          "pdf": {
+            "file": "10-writing.pdf",
+            "bytes": 29795
+          }
+        },
+        {
+          "number": "11",
+          "slug": "review",
+          "title": "Review and self-report",
+          "minutes": 30,
+          "pdf": {
+            "file": "11-review.pdf",
+            "bytes": 34840
+          },
+          "mp3": {
+            "file": "11-review.mp3",
+            "bytes": 358416,
+            "seconds": 59.7
+          }
+        },
+        {
+          "number": "12",
+          "slug": "answer-key",
+          "title": "Answer key and teacher notes",
+          "minutes": 10,
+          "pdf": {
+            "file": "12-answer-key.pdf",
+            "bytes": 55683
+          }
+        },
+        {
+          "number": "13",
+          "slug": "passage-slow",
+          "title": "The passage, read slowly",
+          "minutes": 15,
+          "mp3": {
+            "file": "13-passage-slow.mp3",
+            "bytes": 1736784,
+            "seconds": 289.5
           }
         }
       ]
