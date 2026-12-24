@@ -19,6 +19,7 @@ fails CLOSED on anything it actually recognises.
 """
 import json
 import os
+import posixpath
 import re
 import sys
 
@@ -158,9 +159,15 @@ def main():
         path = norm(raw)
         # The app keeps working copies under <repo>/.claude/worktrees/, so judge
         # a file by its place inside this copy, not by the folder around it.
+        # CLAUDE_PROJECT_DIR is the main checkout even in a session that works in
+        # such a copy, so the three lesson copies are taken off the path as well.
+        # normpath first: a `..` must not walk out of a copy unseen.
+        if path:
+            path = posixpath.normpath(path)
         root = norm(os.environ.get("CLAUDE_PROJECT_DIR", "")).rstrip("/") + "/"
         if len(root) > 1 and path.lower().startswith(root.lower()):
             path = path[len(root):]
+            path = re.sub(r"^\.claude/worktrees/lesson-1[3-5][^/]*/", "", path)
         if path:
             if re.search(r"(^|/)\.claude/", path + "/"):
                 deny("The lane -- phase prompts, gate, guard -- is not yours "
