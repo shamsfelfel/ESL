@@ -2712,6 +2712,252 @@
     },
     {
       "kind": "lesson",
+      "slug": "lesson-13",
+      "path": "lessons/lesson-13",
+      "number": 13,
+      "title": "Lesson 13 — The Note Nobody Would Take",
+      "level": "B1+ → B2 (thirteenth step)",
+      "topic": "A worn banknote, a wallet on a phone, and what makes either of them money",
+      "time": "7 sessions, 50–60 minutes each",
+      "skills": "Listening → Reading → Vocabulary → Grammar → The news → Comprehension → Speaking → Writing",
+      "new": "verbs that choose what follows them — verb + to, verb + -ing, verb + person + to, and verb + preposition + -ing; stop and try, which take both and change their meaning; reporting verbs with a pattern, such as offered to and insisted on, added to the reported speech of Lesson 11; and the weak to and the joined -ing, which are all you hear of the difference. Part 06, the news behind the passage, is back from Lesson 9, because the figures in this passage are real. The passage rises to about 600 words (631), and the question set is unchanged.",
+      "minutes": 340,
+      "bytes": 20154660,
+      "howToWork": [
+        "Play **01-passage.mp3** and listen twice with no text in front of you. Do not open the PDF yet.",
+        "Then work through the parts in number order. Part 04 is grammar and has no audio. Part 05 has the sounds that carry it: a *to* that is almost swallowed, and an *-ing* that runs into the next word.",
+        "**Part 06 is the news behind the passage**, as in Lesson 9. The people in the story are invented and the figures are not. Do it before the comprehension questions. If the subject is too close this week, leave the passage for another day: part 06 works on its own.",
+        "Open part 12, the answer key, only when parts 01 to 11 are finished. The five games come days later, not the same evening."
+      ],
+      "games": [
+        {
+          "number": "14",
+          "slug": "crossword",
+          "title": "Crossword",
+          "minutes": 15,
+          "file": "14-crossword.html",
+          "bytes": 39085
+        },
+        {
+          "number": "15",
+          "slug": "word-search",
+          "title": "Word search",
+          "minutes": 10,
+          "file": "15-word-search.html",
+          "bytes": 24903
+        },
+        {
+          "number": "16",
+          "slug": "memory",
+          "title": "Memory pairs",
+          "minutes": 10,
+          "file": "16-memory.html",
+          "bytes": 15358
+        },
+        {
+          "number": "17",
+          "slug": "criss-cross",
+          "title": "Criss-cross, Arabic clues",
+          "minutes": 15,
+          "file": "17-criss-cross.html",
+          "bytes": 31249
+        },
+        {
+          "number": "18",
+          "slug": "cryptogram",
+          "title": "Cryptogram",
+          "minutes": 15,
+          "file": "18-cryptogram.html",
+          "bytes": 25828
+        }
+      ],
+      "whole": {
+        "pdf": {
+          "file": "00-lesson.pdf",
+          "bytes": 157998
+        },
+        "mp3": {
+          "file": "00-full-section.mp3",
+          "bytes": 5948496,
+          "seconds": 991.4
+        }
+      },
+      "parts": [
+        {
+          "number": "01",
+          "slug": "passage",
+          "title": "Listening and reading: the passage",
+          "minutes": 20,
+          "pdf": {
+            "file": "01-passage.pdf",
+            "bytes": 35608
+          },
+          "mp3": {
+            "file": "01-passage.mp3",
+            "bytes": 3015792,
+            "seconds": 502.6
+          }
+        },
+        {
+          "number": "02",
+          "slug": "listening-questions",
+          "title": "Listening questions",
+          "minutes": 10,
+          "pdf": {
+            "file": "02-listening-questions.pdf",
+            "bytes": 22586
+          },
+          "mp3": {
+            "file": "02-listening-questions.mp3",
+            "bytes": 526608,
+            "seconds": 87.8
+          }
+        },
+        {
+          "number": "03",
+          "slug": "vocabulary",
+          "title": "Vocabulary and Lesson 11 recall",
+          "minutes": 35,
+          "pdf": {
+            "file": "03-vocabulary.pdf",
+            "bytes": 41891
+          },
+          "mp3": {
+            "file": "03-vocabulary.mp3",
+            "bytes": 2087712,
+            "seconds": 348.0
+          }
+        },
+        {
+          "number": "04",
+          "slug": "grammar-verb-patterns",
+          "title": "Grammar: verb + to, verb + -ing, and reporting verbs",
+          "minutes": 50,
+          "pdf": {
+            "file": "04-grammar-verb-patterns.pdf",
+            "bytes": 57178
+          }
+        },
+        {
+          "number": "05",
+          "slug": "to-and-ing",
+          "title": "Pronunciation: the weak to, and the -ing that joins",
+          "minutes": 20,
+          "pdf": {
+            "file": "05-to-and-ing.pdf",
+            "bytes": 39125
+          },
+          "mp3": {
+            "file": "05-to-and-ing.mp3",
+            "bytes": 2174112,
+            "seconds": 362.4
+          }
+        },
+        {
+          "number": "06",
+          "slug": "reading-the-news",
+          "title": "The news behind this passage",
+          "minutes": 30,
+          "pdf": {
+            "file": "06-reading-the-news.pdf",
+            "bytes": 46293
+          }
+        },
+        {
+          "number": "07",
+          "slug": "comprehension",
+          "title": "Comprehension",
+          "minutes": 45,
+          "pdf": {
+            "file": "07-comprehension.pdf",
+            "bytes": 33541
+          },
+          "mp3": {
+            "file": "07-comprehension.mp3",
+            "bytes": 1816416,
+            "seconds": 302.7
+          }
+        },
+        {
+          "number": "08",
+          "slug": "true-false",
+          "title": "True or false",
+          "minutes": 15,
+          "pdf": {
+            "file": "08-true-false.pdf",
+            "bytes": 17052
+          },
+          "mp3": {
+            "file": "08-true-false.mp3",
+            "bytes": 504720,
+            "seconds": 84.1
+          }
+        },
+        {
+          "number": "09",
+          "slug": "speaking",
+          "title": "Speaking",
+          "minutes": 25,
+          "pdf": {
+            "file": "09-speaking.pdf",
+            "bytes": 25150
+          },
+          "mp3": {
+            "file": "09-speaking.mp3",
+            "bytes": 1319472,
+            "seconds": 219.9
+          }
+        },
+        {
+          "number": "10",
+          "slug": "writing",
+          "title": "Writing",
+          "minutes": 35,
+          "pdf": {
+            "file": "10-writing.pdf",
+            "bytes": 29346
+          }
+        },
+        {
+          "number": "11",
+          "slug": "review",
+          "title": "Review and self-report",
+          "minutes": 30,
+          "pdf": {
+            "file": "11-review.pdf",
+            "bytes": 29942
+          },
+          "mp3": {
+            "file": "11-review.mp3",
+            "bytes": 305280,
+            "seconds": 50.9
+          }
+        },
+        {
+          "number": "12",
+          "slug": "answer-key",
+          "title": "Answer key and teacher notes",
+          "minutes": 10,
+          "pdf": {
+            "file": "12-answer-key.pdf",
+            "bytes": 55919
+          }
+        },
+        {
+          "number": "13",
+          "slug": "passage-slow",
+          "title": "The passage, read slowly",
+          "minutes": 15,
+          "mp3": {
+            "file": "13-passage-slow.mp3",
+            "bytes": 1728000,
+            "seconds": 288.0
+          }
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
       "slug": "lesson-14",
       "path": "lessons/lesson-14",
       "number": 14,

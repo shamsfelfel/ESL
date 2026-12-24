@@ -1,0 +1,1927 @@
+{
+  "lesson": 13,
+  "slug": "lesson-13",
+  "title": "Lesson 13 — The Note Nobody Would Take",
+  "level": "B1+ → B2 (thirteenth step)",
+  "topic": "A worn banknote, a wallet on a phone, and what makes either of them money",
+  "time": "7 sessions, 50–60 minutes each",
+  "skills": "Listening → Reading → Vocabulary → Grammar → The news → Comprehension → Speaking → Writing",
+  "new_in_this_lesson": "verbs that choose what follows them — verb + to, verb + -ing, verb + person + to, and verb + preposition + -ing; stop and try, which take both and change their meaning; reporting verbs with a pattern, such as offered to and insisted on, added to the reported speech of Lesson 11; and the weak to and the joined -ing, which are all you hear of the difference. Part 06, the news behind the passage, is back from Lesson 9, because the figures in this passage are real. The passage rises to about 600 words (631), and the question set is unchanged.",
+  "passage_words": 631,
+  "footer": "Lesson 13 — The Note Nobody Would Take",
+  "voices": {
+    "reader": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "slow": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-25%",
+      "pitch": "+0Hz"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "banknote",
+      "answer": "BANKNOTE",
+      "type": "noun",
+      "meaning": "a piece of paper money",
+      "arabic": "ورقة نقدية",
+      "icon": "banknote"
+    },
+    {
+      "word": "trader",
+      "answer": "TRADER",
+      "type": "noun",
+      "meaning": "a person who buys and sells things for a living",
+      "arabic": "تاجر",
+      "icon": "person"
+    },
+    {
+      "word": "refuse",
+      "answer": "REFUSE",
+      "type": "verb",
+      "meaning": "to say no to doing or taking something",
+      "arabic": "يرفض"
+    },
+    {
+      "word": "tape",
+      "answer": "TAPE",
+      "type": "noun",
+      "meaning": "a thin sticky strip that holds things together",
+      "arabic": "شريط لاصق",
+      "icon": "tape"
+    },
+    {
+      "word": "worn",
+      "answer": "WORN",
+      "type": "adjective",
+      "meaning": "thin or damaged because it has been used for a long time",
+      "arabic": "بالٍ، مهترئ"
+    },
+    {
+      "word": "commission",
+      "answer": "COMMISSION",
+      "type": "noun",
+      "meaning": "money a person keeps for doing a money job for you",
+      "arabic": "عمولة"
+    },
+    {
+      "word": "wallet",
+      "answer": "WALLET",
+      "type": "noun",
+      "meaning": "a small case for money, or an app on a phone that does the same job",
+      "arabic": "محفظة",
+      "icon": "wallet"
+    },
+    {
+      "word": "balance",
+      "answer": "BALANCE",
+      "type": "noun",
+      "meaning": "the amount of money that is in an account now",
+      "arabic": "رصيد"
+    },
+    {
+      "word": "transfer",
+      "answer": "TRANSFER",
+      "type": "noun",
+      "meaning": "the moving of money from one account to another",
+      "arabic": "حوالة، تحويل",
+      "icon": "transfer"
+    },
+    {
+      "word": "insist",
+      "answer": "INSIST",
+      "type": "verb",
+      "meaning": "to say firmly that something must happen",
+      "arabic": "يُصرّ"
+    },
+    {
+      "word": "mend",
+      "answer": "MEND",
+      "type": "verb",
+      "meaning": "to make something torn or broken whole again",
+      "arabic": "يُصلح، يرقّع"
+    },
+    {
+      "word": "avoid",
+      "answer": "AVOID",
+      "type": "verb",
+      "meaning": "to take care not to do something",
+      "arabic": "يتجنّب"
+    },
+    {
+      "word": "coin",
+      "answer": "COIN",
+      "type": "noun",
+      "meaning": "a round piece of metal money",
+      "arabic": "قطعة نقدية معدنية",
+      "icon": "coin"
+    },
+    {
+      "word": "salary",
+      "answer": "SALARY",
+      "type": "noun",
+      "meaning": "the money a person is paid every month for a job",
+      "arabic": "راتب",
+      "icon": "calendar"
+    }
+  ],
+  "recall": [
+    {
+      "word": "screenshot",
+      "answer": "SCREENSHOT",
+      "meaning": "a picture of what a phone or computer screen shows",
+      "icon": "browser"
+    },
+    {
+      "word": "crop",
+      "answer": "CROP",
+      "meaning": "to cut away the edges of a picture"
+    },
+    {
+      "word": "admit",
+      "answer": "ADMIT",
+      "meaning": "to say that something is true, although you would prefer not to"
+    },
+    {
+      "word": "trace",
+      "answer": "TRACE",
+      "meaning": "to follow something back, step by step, to where it began"
+    },
+    {
+      "word": "official",
+      "answer": "OFFICIAL",
+      "meaning": "coming from the people in charge, so it is the real one"
+    }
+  ],
+  "how_to_work": [
+    "Play **01-passage.mp3** and listen twice with no text in front of you. Do not open the PDF yet.",
+    "Then work through the parts in number order. Part 04 is grammar and has no audio. Part 05 has the sounds that carry it: a *to* that is almost swallowed, and an *-ing* that runs into the next word.",
+    "**Part 06 is the news behind the passage**, as in Lesson 9. The people in the story are invented and the figures are not. Do it before the comprehension questions. If the subject is too close this week, leave the passage for another day: part 06 works on its own.",
+    "Open part 12, the answer key, only when parts 01 to 11 are finished. The five games come days later, not the same evening."
+  ],
+  "full_section": {
+    "parts": [
+      "01",
+      "02",
+      "07",
+      "08"
+    ],
+    "gap": 3,
+    "closing": [
+      {
+        "pause": 2
+      },
+      {
+        "say": "This is the end of lesson thirteen.",
+        "voice": "narrator"
+      }
+    ]
+  },
+  "games": [
+    {
+      "number": "14",
+      "slug": "crossword",
+      "title": "Crossword",
+      "style": "crossword",
+      "minutes": 15
+    },
+    {
+      "number": "15",
+      "slug": "word-search",
+      "title": "Word search",
+      "style": "word-search",
+      "minutes": 10
+    },
+    {
+      "number": "16",
+      "slug": "memory",
+      "title": "Memory pairs",
+      "style": "memory",
+      "minutes": 10,
+      "pairs": 10
+    },
+    {
+      "number": "17",
+      "slug": "criss-cross",
+      "title": "Criss-cross, Arabic clues",
+      "style": "criss-cross",
+      "minutes": 15
+    },
+    {
+      "number": "18",
+      "slug": "cryptogram",
+      "title": "Cryptogram",
+      "style": "cryptogram",
+      "minutes": 15,
+      "given": 3
+    }
+  ],
+  "parts": [
+    {
+      "number": "01",
+      "slug": "passage",
+      "title": "Listening and reading: the passage",
+      "minutes": 20,
+      "sheet": true,
+      "audio": true,
+      "print_only": {
+        "markers": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "note": "The sentence-insertion markers are printed in the passage and are never read aloud."
+      },
+      "markdown": "> **How to do the listening.** The same rule as every lesson so far: the student listens **twice with no text**, then reads.  \n> Audio: `01-passage.mp3` first, then the parts in number order. The part to protect this week is `05-to-and-ing.mp3`: *stopped to talk* and *stopped talking* say opposite things, and the whole difference is two very small sounds.\n\n### 1.1 Before listening (3 minutes, Arabic is fine here)\n\n1. What makes a piece of paper worth twenty shekels? Who has to agree?\n2. You pay with a phone. What can go wrong between pressing *send* and leaving with the bag?\n3. Is there something in your home that has been mended more than once? Why was it mended, and not replaced?\n\n### 1.4 Now read the passage\n\n### Passage: *The Note Nobody Would Take* (631 words)\n\nBy ten in the morning, four traders had refused to take Salma's banknote. It was a twenty-shekel note, as soft as cloth, with a strip of old tape down the middle. The fifth trader held it up to the light, apologised for disappointing her, and gave it back. He did not say that it was false. He said that nobody would accept it from him either.\n\n**[A]** Paper money is paper, and paper wears out. A financial expert in Ramallah says that about seventeen per cent of the cash in use needs to be replaced every year, and that in Gaza none has been replaced since the war began in 2023. Israel has not let new notes in. So the same notes keep moving from hand to hand, growing thinner, until the worst of them stop being money at all.\n\nSome traders will take a worn note for a price. The government media office in Gaza says that these commissions have risen to ten per cent, and that it is against the law to charge one, or to refuse a worn note that is still legal. Salma knew this. She also knew that you cannot buy lentils with a law.\n\nHer brother Adam had advised her to try the wallet on her phone. It holds a balance instead of notes, and a transfer moves part of that balance to somebody else in seconds, when there is a signal. At the next shop she agreed to pay that way. She chose rice, lentils and soap, typed the trader's number, pressed *send*, and watched a small circle turn. The connection had gone.\n\n**[B]** The trader was polite, but he insisted on seeing the official message before she left with the bag. Salma offered to show him a screenshot. He admitted that he had stopped accepting screenshots in the spring, when a customer cropped an old one and walked out with a sack of flour. He could trace a transfer, he said. He could not trace a picture. So they stood on either side of the rice for twenty-five minutes and talked about his daughter's exams, and when the phone finally buzzed they both laughed.\n\n**[C]** Beside the bakery sits a man who mends money. He has a lamp, a blade and a roll of clear tape. He refuses to join halves of two different notes, and he never promises that a shop will take his work. Salma asked him to look at the twenty. He spent four minutes mending it, charged her one coin, and told her to avoid folding it.\n\nIs the phone the answer, then? Often it is. A balance cannot tear, and every transfer leaves a record. But a wallet needs a charged battery, a signal and an identity card, and the people who have lost all three are usually the people who have lost the most. Cash is no easier to reach. Israeli attacks have destroyed more than fifty bank branches, according to the Palestine Monetary Authority, so a salary that arrives in an account may never become notes in a hand.\n\n**[D]** Behind Salma stood an old woman with a phone that had buttons and a note that had lost a corner. For her, the new system had not replaced the old one. It had closed one more door.\n\nOn the way home Salma tried using the note once more, at a tea stall. The boy turned it over, found the new tape, and smiled. \"This one has been to the doctor,\" he said, and he gave her a glass of tea and a handful of change.\n\nA banknote is worth what the next person agrees it is worth. So is a message on a screen. Money has always been a promise. In Gaza, you can see where it has been mended.\n\n### 1.5 Read aloud\n\nRead the passage aloud **once** and record it. Then find these four and read their sentences again: *refused to take*, *agreed to pay*, *offered to show*, *insisted on seeing*. Put the weight on the two verbs and almost none on the *to* or the *on* between them. Part 05 explains why. Your own recording is where you will hear whether you do it.\n",
+      "segments": [
+        {
+          "say": "Lesson thirteen. The Note Nobody Would Take. Listening practice.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "You will hear about a woman with an old banknote, the traders who would not take it, and what she tried next. Listen for what each person agreed to do, and what each person refused to do. You will hear it two times. Do not read the text. Listen only.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Now listen.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "say": "By ten in the morning, four traders had refused to take Salma's banknote. It was a twenty-shekel note, as soft as cloth, with a strip of old tape down the middle. The fifth trader held it up to the light, apologised for disappointing her, and gave it back. He did not say that it was false. He said that nobody would accept it from him either.\n\nPaper money is paper, and paper wears out. A financial expert in Ramallah says that about seventeen per cent of the cash in use needs to be replaced every year, and that in Gaza none has been replaced since the war began in 2023. Israel has not let new notes in. So the same notes keep moving from hand to hand, growing thinner, until the worst of them stop being money at all.\n\nSome traders will take a worn note for a price. The government media office in Gaza says that these commissions have risen to ten per cent, and that it is against the law to charge one, or to refuse a worn note that is still legal. Salma knew this. She also knew that you cannot buy lentils with a law.\n\nHer brother Adam had advised her to try the wallet on her phone. It holds a balance instead of notes, and a transfer moves part of that balance to somebody else in seconds, when there is a signal. At the next shop she agreed to pay that way. She chose rice, lentils and soap, typed the trader's number, pressed send, and watched a small circle turn. The connection had gone.\n\nThe trader was polite, but he insisted on seeing the official message before she left with the bag. Salma offered to show him a screenshot. He admitted that he had stopped accepting screenshots in the spring, when a customer cropped an old one and walked out with a sack of flour. He could trace a transfer, he said. He could not trace a picture. So they stood on either side of the rice for twenty-five minutes and talked about his daughter's exams, and when the phone finally buzzed they both laughed.\n\nBeside the bakery sits a man who mends money. He has a lamp, a blade and a roll of clear tape. He refuses to join halves of two different notes, and he never promises that a shop will take his work. Salma asked him to look at the twenty. He spent four minutes mending it, charged her one coin, and told her to avoid folding it.\n\nIs the phone the answer, then? Often it is. A balance cannot tear, and every transfer leaves a record. But a wallet needs a charged battery, a signal and an identity card, and the people who have lost all three are usually the people who have lost the most. Cash is no easier to reach. Israeli attacks have destroyed more than fifty bank branches, according to the Palestine Monetary Authority, so a salary that arrives in an account may never become notes in a hand.\n\nBehind Salma stood an old woman with a phone that had buttons and a note that had lost a corner. For her, the new system had not replaced the old one. It had closed one more door.\n\nOn the way home Salma tried using the note once more, at a tea stall. The boy turned it over, found the new tape, and smiled. \"This one has been to the doctor,\" he said, and he gave her a glass of tea and a handful of change.\n\nA banknote is worth what the next person agrees it is worth. So is a message on a screen. Money has always been a promise. In Gaza, you can see where it has been mended.",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "Now listen again.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "say": "By ten in the morning, four traders had refused to take Salma's banknote. It was a twenty-shekel note, as soft as cloth, with a strip of old tape down the middle. The fifth trader held it up to the light, apologised for disappointing her, and gave it back. He did not say that it was false. He said that nobody would accept it from him either.\n\nPaper money is paper, and paper wears out. A financial expert in Ramallah says that about seventeen per cent of the cash in use needs to be replaced every year, and that in Gaza none has been replaced since the war began in 2023. Israel has not let new notes in. So the same notes keep moving from hand to hand, growing thinner, until the worst of them stop being money at all.\n\nSome traders will take a worn note for a price. The government media office in Gaza says that these commissions have risen to ten per cent, and that it is against the law to charge one, or to refuse a worn note that is still legal. Salma knew this. She also knew that you cannot buy lentils with a law.\n\nHer brother Adam had advised her to try the wallet on her phone. It holds a balance instead of notes, and a transfer moves part of that balance to somebody else in seconds, when there is a signal. At the next shop she agreed to pay that way. She chose rice, lentils and soap, typed the trader's number, pressed send, and watched a small circle turn. The connection had gone.\n\nThe trader was polite, but he insisted on seeing the official message before she left with the bag. Salma offered to show him a screenshot. He admitted that he had stopped accepting screenshots in the spring, when a customer cropped an old one and walked out with a sack of flour. He could trace a transfer, he said. He could not trace a picture. So they stood on either side of the rice for twenty-five minutes and talked about his daughter's exams, and when the phone finally buzzed they both laughed.\n\nBeside the bakery sits a man who mends money. He has a lamp, a blade and a roll of clear tape. He refuses to join halves of two different notes, and he never promises that a shop will take his work. Salma asked him to look at the twenty. He spent four minutes mending it, charged her one coin, and told her to avoid folding it.\n\nIs the phone the answer, then? Often it is. A balance cannot tear, and every transfer leaves a record. But a wallet needs a charged battery, a signal and an identity card, and the people who have lost all three are usually the people who have lost the most. Cash is no easier to reach. Israeli attacks have destroyed more than fifty bank branches, according to the Palestine Monetary Authority, so a salary that arrives in an account may never become notes in a hand.\n\nBehind Salma stood an old woman with a phone that had buttons and a note that had lost a corner. For her, the new system had not replaced the old one. It had closed one more door.\n\nOn the way home Salma tried using the note once more, at a tea stall. The boy turned it over, found the new tape, and smiled. \"This one has been to the doctor,\" he said, and he gave her a glass of tea and a handful of change.\n\nA banknote is worth what the next person agrees it is worth. So is a message on a screen. Money has always been a promise. In Gaza, you can see where it has been mended.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "This is the end of the passage.",
+          "voice": "narrator"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "slug": "listening-questions",
+      "title": "Listening questions",
+      "minutes": 10,
+      "sheet": true,
+      "audio": true,
+      "markdown": "### 1.2 Listening — first time (no text)\n\n- **L1.** How many traders had refused the note by ten in the morning, and what did it look like?\n- **L2.** Why had the trader with the rice stopped accepting screenshots?\n- **L3.** What did the man beside the bakery do for Salma, what did he charge, and what did he tell her?\n- **L4.** Who was standing behind Salma, and what did she have with her?\n\n### 1.3 Listening — second time (no text)\n\nWrite **three pairs of verbs you heard together**. *Refused to take* is one, and *stop being* is another. That is today's grammar, and you do not need the rule yet. Then write **the last sentence of the passage**, and one line on what you think it means. Then **one word** you heard but did not understand.\n",
+      "segments": [
+        {
+          "say": "Now answer the listening questions. Write a short answer for each one.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Question one. How many traders had refused the note by ten in the morning, and what did it look like?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 9
+        },
+        {
+          "say": "Question two. Why had the trader with the rice stopped accepting screenshots?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 9
+        },
+        {
+          "say": "Question three. What did the man beside the bakery do for Salma, what did he charge, and what did he tell her?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 9
+        },
+        {
+          "say": "Question four. Who was standing behind Salma, and what did she have with her?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 9
+        },
+        {
+          "say": "Now listen to the passage once more, and write three pairs of verbs that you heard together, like refused to take.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "This is the end of the listening questions.",
+          "voice": "narrator"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "slug": "vocabulary",
+      "title": "Vocabulary and Lesson 11 recall",
+      "minutes": 35,
+      "sheet": true,
+      "audio": true,
+      "markdown": "### 2.1 Key words\n\n| # | Word | Type | Simple meaning | Arabic | Example |\n|---|---|---|---|---|---|\n| 1 | banknote | noun | a piece of paper money | ورقة نقدية | Four traders had refused to take Salma's **banknote**. |\n| 2 | trader | noun | a person who buys and sells things for a living | تاجر | The fifth **trader** held it up to the light. |\n| 3 | refuse | verb | to say no to doing or taking something | يرفض | He **refuses** to join halves of two different notes. |\n| 4 | tape | noun | a thin sticky strip that holds things together | شريط لاصق | It had a strip of old **tape** down the middle. |\n| 5 | worn | adjective | thin or damaged because it has been used for a long time | بالٍ، مهترئ | Some traders will take a **worn** note for a price. |\n| 6 | commission | noun | money a person keeps for doing a money job for you | عمولة | The media office says that these **commissions** have risen to ten per cent. |\n| 7 | wallet | noun | a small case for money, or an app on a phone that does the same job | محفظة | Adam had advised her to try the **wallet** on her phone. |\n| 8 | balance | noun | the amount of money that is in an account now | رصيد | A **balance** cannot tear. |\n| 9 | transfer | noun | the moving of money from one account to another | حوالة، تحويل | Every **transfer** leaves a record. |\n| 10 | insist | verb | to say firmly that something must happen | يُصرّ | He **insisted** on seeing the official message. |\n| 11 | mend | verb | to make something torn or broken whole again | يُصلح، يرقّع | Beside the bakery sits a man who **mends** money. |\n| 12 | avoid | verb | to take care not to do something | يتجنّب | He told her to **avoid** folding it. |\n| 13 | coin | noun | a round piece of metal money | قطعة نقدية معدنية | The man charged her one **coin**. |\n| 14 | salary | noun | the money a person is paid every month for a job | راتب | A **salary** that arrives in an account may never become notes in a hand. |\n\n**Two things to notice.** *Transfer* is a noun and a verb, and the stress moves: a **TRANS**fer <span class=\"ipa\">/ˈtrænsfɜː/</span>, but to trans**FER** money <span class=\"ipa\">/trænsˈfɜː/</span>. And *mend* is close to *repair* from Lesson 5, but it is mostly for things that tear or break in your hands: you mend a sleeve, a chair or a banknote, and you repair a laptop.\n\n### 2.2 Synonyms and opposites\n\n| Word | Synonym | Opposite |\n|---|---|---|\n| refuse | say no to, turn down | accept, agree to |\n| worn | worn out, thin with use | new |\n| mend | repair, fix | tear, break |\n| avoid | keep away from, take care not to | look for |\n| insist | demand, say firmly | give way |\n| trader | seller, shopkeeper | customer |\n| admit (Lesson 11) | accept that it is true | deny |\n| official (Lesson 11) | from the people in charge | unofficial |\n\n### 2.3 Expressions to learn\n\n| Expression | What it really means |\n|---|---|\n| **wear out** | become thin or broken after a lot of use |\n| **from hand to hand** | from one person to the next, again and again |\n| **for a price** | yes, but you will have to pay for it |\n| **against the law** | not allowed by the law |\n| **hold it up to the light** | look through it, to check that it is real |\n| **walk out with** | leave with something you have not paid for |\n| **leave a record** | make something that can be checked later |\n| **a handful of change** | some coins, as many as fit in one hand |\n| **close one more door** | take away one more thing a person could do |\n\n### 2.4 Vocabulary practice\n\n**A. Write the opposite:**\n\n1. refuse → \\_\\_\\_\\_\\_\\_\\_\\_\n2. worn → \\_\\_\\_\\_\\_\\_\\_\\_\n3. mend → \\_\\_\\_\\_\\_\\_\\_\\_\n4. insist → \\_\\_\\_\\_\\_\\_\\_\\_\n5. trader → \\_\\_\\_\\_\\_\\_\\_\\_\n\n**B. Which word is different? Say why:**\n\n1. banknote — coin — cash — tape\n2. blade — tape — lamp — salary\n3. refuse — insist — admit — wallet\n\n**C. The five words from Lesson 11.** Put each one in the right place, in the right form: *screenshot · crop · admit · trace · official*\n\n1. The \\_\\_\\_\\_\\_\\_\\_\\_ message comes from the bank, not from the person who is paying.\n2. Somebody had \\_\\_\\_\\_\\_\\_\\_\\_ the picture, so the date was missing.\n3. Every transfer has a number, so the bank can \\_\\_\\_\\_\\_\\_\\_\\_ it.\n4. A \\_\\_\\_\\_\\_\\_\\_\\_ only shows what was on a screen. It does not prove that the money arrived.\n5. A week later the customer \\_\\_\\_\\_\\_\\_\\_\\_ that he had never paid for the flour.\n\n**D. Say it in your own words:**\n\n1. What is the difference between a **balance** and a **salary**?\n2. A bag tears. When would you **mend** it, and when would you replace it?\n3. Why might a person pay a **commission** to use their own money?\n",
+      "segments": [
+        {
+          "say": "Vocabulary practice. You will hear a word, then its meaning, then an example sentence. Repeat the word in the silence.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 1.",
+          "voice": "narrator"
+        },
+        {
+          "say": "banknote",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "banknote. a piece of paper money.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Four traders had refused to take Salma's banknote.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 2.",
+          "voice": "narrator"
+        },
+        {
+          "say": "trader",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "trader. a person who buys and sells things for a living.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "The fifth trader held it up to the light.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 3.",
+          "voice": "narrator"
+        },
+        {
+          "say": "refuse",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "refuse. to say no to doing or taking something.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "He refuses to join halves of two different notes.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 4.",
+          "voice": "narrator"
+        },
+        {
+          "say": "tape",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "tape. a thin sticky strip that holds things together.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "It had a strip of old tape down the middle.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 5.",
+          "voice": "narrator"
+        },
+        {
+          "say": "worn",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "worn. thin or damaged because it has been used for a long time.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Some traders will take a worn note for a price.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 6.",
+          "voice": "narrator"
+        },
+        {
+          "say": "commission",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "commission. money a person keeps for doing a money job for you.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "The media office says that these commissions have risen to ten per cent.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 7.",
+          "voice": "narrator"
+        },
+        {
+          "say": "wallet",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "wallet. a small case for money, or an app on a phone that does the same job.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Adam had advised her to try the wallet on her phone.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 8.",
+          "voice": "narrator"
+        },
+        {
+          "say": "balance",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "balance. the amount of money that is in an account now.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A balance cannot tear.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 9.",
+          "voice": "narrator"
+        },
+        {
+          "say": "transfer",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "transfer. the moving of money from one account to another.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Every transfer leaves a record.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 10.",
+          "voice": "narrator"
+        },
+        {
+          "say": "insist",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "insist. to say firmly that something must happen.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "He insisted on seeing the official message.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 11.",
+          "voice": "narrator"
+        },
+        {
+          "say": "mend",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "mend. to make something torn or broken whole again.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Beside the bakery sits a man who mends money.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 12.",
+          "voice": "narrator"
+        },
+        {
+          "say": "avoid",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "avoid. to take care not to do something.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "He told her to avoid folding it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 13.",
+          "voice": "narrator"
+        },
+        {
+          "say": "coin",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "coin. a round piece of metal money.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "The man charged her one coin.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Word 14.",
+          "voice": "narrator"
+        },
+        {
+          "say": "salary",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "salary. the money a person is paid every month for a job.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A salary that arrives in an account may never become notes in a hand.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "say": "Now five words from Lesson 11, two lessons ago. All five of them are in this lesson's passage. Say the meaning before you hear it.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "screenshot",
+          "voice": "reader"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "say": "a picture of what a phone or computer screen shows",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "crop",
+          "voice": "reader"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "say": "to cut away the edges of a picture",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "admit",
+          "voice": "reader"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "say": "to say that something is true, although you would prefer not to",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "trace",
+          "voice": "reader"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "say": "to follow something back, step by step, to where it began",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "official",
+          "voice": "reader"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "say": "coming from the people in charge, so it is the real one",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "This is the end of the vocabulary practice.",
+          "voice": "narrator"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "slug": "grammar-verb-patterns",
+      "title": "Grammar: verb + to, verb + -ing, and reporting verbs",
+      "minutes": 50,
+      "sheet": true,
+      "audio": false,
+      "markdown": "### Come back to: reported speech, and a verb that says more than *said*\n\nLesson 11 taught reported speech: *say* and *tell*, and the verb that moves one step back. Two lines to remind you:\n\n| The line | What it is |\n|---|---|\n| \"I can't take it.\" | the exact words |\n| He said that he **could not** take it. | reported, one step back in time |\n\n**New this time: one verb that reports the words and also tells you what the speaker was doing.** *He said that…* is always safe, but it is flat. It does not tell you if the man was kind, firm or cold. These verbs do:\n\n| What was said | With *said that* | With one reporting verb |\n|---|---|---|\n| \"No, I don't want it.\" | He said that he did not want it. | He **refused to take** it. |\n| \"I'm sorry I can't take it.\" | He said that he was sorry he could not take it. | He **apologised for not taking** it. |\n| \"Let me show you a screenshot.\" | She said that she could show him a screenshot. | She **offered to show** him a screenshot. |\n| \"I must see the official message.\" | He said that he had to see the official message. | He **insisted on seeing** the official message. |\n| \"Try the wallet on your phone.\" | Adam said that she should try the wallet. | Adam **advised her to try** the wallet. |\n\nYou have one of these already. In Lesson 11, Lina *asked everyone* **not to forward** *the picture*. *Advised her to try* is the same shape.\n\nNow look only at the last column, and at what comes straight after each reporting verb: *to take*, *for not taking*, *to show*, *on seeing*, *her to try*. You cannot exchange them. *He insisted to see* is not English, and *she offered showing* is not English either. **The first verb chooses what follows it.** That is the whole of today's grammar.\n\n**Quick practice.** Lesson 11 first. Numbers 1 and 2 are statements, so move the verb one step back. Number 3 is an instruction, so it needs *to* or *not to*.\n\n1. \"I will wait for the message.\" → The trader said that \\_\\_\\_\\_\\_\\_\\_\\_\n2. \"I have never paid by phone.\" → The old woman said that \\_\\_\\_\\_\\_\\_\\_\\_\n3. \"Don't fold it.\" → The man told her \\_\\_\\_\\_\\_\\_\\_\\_\n\n---\n\n### 3.1 The first verb decides\n\nWhen one of today's verbs is followed by another verb, the second one takes *to*, or it takes *-ing*:\n\n> Four traders refused **to take** the note.  \n> The same notes keep **moving** from hand to hand.\n\n*Refuse* takes *to*, every time. *Keep* takes *-ing*, every time. The second verb has no say in it. So do not learn *refuse*. Learn *refuse to do*. Do not learn *avoid*. Learn *avoid doing*. The verb and its partner are one piece.\n\nOne tendency helps when you have to guess. Verbs that look **forward** to something not done yet often take *to*: *agree, offer, promise, plan, hope*. Verbs about something **already going on** often take *-ing*: *keep, stop, finish, enjoy*. It is a tendency and not a rule: *avoid* looks forward, and it takes *-ing*.\n\n### 3.2 Verb + *to* + verb\n\n| Verbs | Example |\n|---|---|\n| *refuse, agree, offer, promise* | She **agreed to pay** that way. |\n| *want, hope, plan, decide* | She **decided to try** the phone. |\n| *need, learn, manage, afford* | She could not **afford to lose** twenty shekels. |\n\n*Not* goes before *to*: she decided **not to argue**. And the second verb can be passive (Lesson 9): these notes need **to be replaced**.\n\n### 3.3 Verb + *-ing*\n\n| Verbs | Example |\n|---|---|\n| *keep, stop, finish, give up* | He **stopped accepting** screenshots. |\n| *avoid, enjoy, mind, suggest* | She **avoided folding** the note again. |\n| *admit, deny* | The customer **admitted cropping** the picture. |\n| *spend* + time | He **spent four minutes mending** it. |\n\n*Admit* and *deny* can also take *that*, as in Lesson 11. The passage does it: *he* **admitted that** *he had stopped accepting screenshots*.\n\n### 3.4 Verb + person + *to* + verb\n\nSome verbs can take a person before *to*, and that person does the second action: *tell, advise, warn, ask, want*.\n\n> Adam **advised her to try** the wallet.  \n> Salma **asked him to look** at the twenty.  \n> He **told her to avoid** folding it.\n\nAfter *tell*, *advise* and *warn*, the person must be there. After *ask* and *want*, you need one only when somebody else does the second action: *she wants to pay*, but *she wants him to pay*.\n\nLook at the last line in the box, because it is a chain. *Told* chose *her to avoid*. Then *avoid* chose *folding*. **Each verb decides only what comes straight after it.** A long sentence is a line of these small choices, and you can check them one at a time.\n\nTwo mistakes to watch for here:\n\n| ✗ | ✓ | Why |\n|---|---|---|\n| *She wants* **that he mends** *the note.* | *She wants* **him to mend** *the note.* | Arabic says *تريد أن يُصلح الورقة*; English has no *that* after *want* |\n| *He advised* **to try** *the wallet.* | *He advised* **her to try** *the wallet.* | after *advise*, the person cannot be missing |\n\n### 3.5 Verb + preposition + *-ing*\n\nAfter a preposition — *for, on, about, of, without* — the verb takes *-ing*. This one you can trust every time.\n\n| Pattern | Example |\n|---|---|\n| *apologise for* | He **apologised for disappointing** her. |\n| *insist on* | He **insisted on seeing** the official message. |\n| *thank somebody for* | She **thanked him for mending** it. |\n| *think about* | She **thought about going** home. |\n| *without* | She left the shop **without paying** a commission. |\n\nArabic helps you here. In *أصرّ على رؤية الرسالة*, the word after *على* is not a verb. It is a noun made from a verb. English *-ing* does the same job after *on*. *Not* goes straight after the preposition: *he apologised for* **not taking** *it*.\n\n### 3.6 The trap: *stop* and *try* take both\n\nWith these two verbs both shapes are correct, and they do not mean the same thing.\n\n| | |\n|---|---|\n| He stopped **accepting** screenshots. | He does not accept them any more. |\n| He stopped **to look** at the screenshot. | He stopped something else, because he wanted to look. |\n| She tried **using** the note. | She used it, to see what would happen. |\n| She tried **to use** the note. | She wanted to use it, and perhaps she could not. |\n\n***stop* + *-ing*:** the *-ing* action is the one that **ends**. ***stop* + *to*:** the *to* action is the one that **begins**. Here *to* answers the question *why?*\n\n***try* + *-ing*:** an experiment. Doing it is easy; you want to know if it helps. ***try* + *to*:** an effort. Doing it is the hard part.\n\nSalma did both. By ten in the morning she had **tried to use** the note, and four traders had refused it. On the way home, in the passage's own words, she **tried using** it once more, to see what would happen, and the boy took it.\n\n### 3.7 Five mistakes, corrected\n\n| ✗ | ✓ | Why |\n|---|---|---|\n| *He refused taking the note.* | *He refused to take the note.* | *refuse* takes *to* |\n| *He insisted to see the message.* | *He insisted on seeing the message.* | *insist on*, then *-ing* |\n| *She avoided to fold it.* | *She avoided folding it.* | *avoid* takes *-ing* |\n| *He apologised to keep her waiting.* | *He apologised for keeping her waiting.* | *apologise for*, then *-ing* |\n| *He suggested me to try the wallet.* | *He suggested trying the wallet.* | *suggest* never takes a person + *to*. Use *advise* for that. |\n\n### 3.8 Grammar practice\n\n**A. *to* or *-ing*? Put the verb in the right form.**\n\n1. Four traders refused \\_\\_\\_\\_\\_\\_\\_\\_ (take) the note.\n2. The same notes keep \\_\\_\\_\\_\\_\\_\\_\\_ (move) from hand to hand.\n3. The bank agreed \\_\\_\\_\\_\\_\\_\\_\\_ (trace) the transfer.\n4. The man spent four minutes \\_\\_\\_\\_\\_\\_\\_\\_ (mend) it.\n5. After that morning she avoided \\_\\_\\_\\_\\_\\_\\_\\_ (fold) her money.\n6. She could not afford \\_\\_\\_\\_\\_\\_\\_\\_ (lose) twenty shekels.\n\n**B. Add the preposition, and the verb in the right form.**\n\n1. The trader insisted \\_\\_\\_\\_\\_\\_\\_\\_ (read) the official message first.\n2. He apologised \\_\\_\\_\\_\\_\\_\\_\\_ (keep) her for so long.\n3. She thanked the man \\_\\_\\_\\_\\_\\_\\_\\_ (mend) the note.\n4. Nobody should leave a shop \\_\\_\\_\\_\\_\\_\\_\\_ (pay).\n\n**C. Verb + person + *to*. Report or rewrite each line with the verb in brackets.**\n\n1. Adam to Salma: \"Try the wallet.\" (advise) → \\_\\_\\_\\_\\_\\_\\_\\_\n2. Salma to the man: \"Please look at this note.\" (ask) → \\_\\_\\_\\_\\_\\_\\_\\_\n3. The man to Salma: \"Don't fold it.\" (tell) → \\_\\_\\_\\_\\_\\_\\_\\_\n4. The trader's daughter must pass her exams. He hopes for it. (want) → The trader wants \\_\\_\\_\\_\\_\\_\\_\\_\n\n**D. Come back to: one reporting verb for each line.** Use *admit, apologise, insist, offer, refuse*, once each.\n\n1. \"I'm sorry I kept you waiting.\" → The trader \\_\\_\\_\\_\\_\\_\\_\\_\n2. \"No, I won't join halves of two different notes.\" → The man \\_\\_\\_\\_\\_\\_\\_\\_\n3. \"I'll carry the rice for you.\" → Adam \\_\\_\\_\\_\\_\\_\\_\\_\n4. \"I must see the official message. I really must.\" → The trader \\_\\_\\_\\_\\_\\_\\_\\_\n5. \"Yes, I cropped the screenshot.\" → The customer \\_\\_\\_\\_\\_\\_\\_\\_\n\n**E. The trap. What does each sentence tell you? Answer the question.**\n\n1. *The trader stopped to talk to her.* After that, was he talking to her?\n2. *The trader stopped talking to her.* After that, was he talking to her?\n3. *She tried turning the phone off and on.* Did she turn it off and on?\n4. *She tried to send the money.* Do you know if the money went?\n\n**F. Find the mistake and correct it.**\n\n1. The bank refused tracing the transfer.\n2. She wants that the trader waits five minutes.\n3. He insisted to see the original message, not a screenshot.\n4. Adam suggested her to pay by phone.\n5. The man told her to avoid to fold it.\n"
+    },
+    {
+      "number": "05",
+      "slug": "to-and-ing",
+      "title": "Pronunciation: the weak to, and the -ing that joins",
+      "minutes": 20,
+      "sheet": true,
+      "audio": true,
+      "segments": [
+        {
+          "say": "Pronunciation. The weak to, and the I N G that joins the next word.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "First, the word to. Between two verbs it is short and quiet. The two verbs are strong. Listen to each line twice, then repeat it.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "He refused to take it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "He refused to take it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "She agreed to pay by phone.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "She agreed to pay by phone.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "She offered to show him a screenshot.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "She offered to show him a screenshot.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Adam advised her to try the wallet.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Adam advised her to try the wallet.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Before a vowel, to has a slightly longer sound, and it joins the next word. Listen.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "say": "She asked him to open it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "She asked him to open it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Now the I N G ending. The N G is one sound, at the back of the mouth, with no hard G after it. When the next word begins with a vowel, the two words join. Listen.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "say": "He spent four minutes mending it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "He spent four minutes mending it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Avoid folding it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Avoid folding it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "He insisted on seeing it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "He insisted on seeing it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "He apologised for asking again.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "He apologised for asking again.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Now the pair that changes the meaning. Listen to both, one after the other. The first one means that the talking ended. The second one means that the talking began.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "He stopped talking.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "say": "He stopped to talk.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Again.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.5
+        },
+        {
+          "say": "He stopped talking.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "say": "He stopped to talk.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "And with the verb try. The first one is an experiment. The second one is an effort.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "She tried using the note.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "say": "She tried to use the note.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Again.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.5
+        },
+        {
+          "say": "She tried using the note.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "say": "She tried to use the note.",
+          "voice": "reader"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Now the first test. What did you hear between the two verbs, or after them? Say to, or say I N G. Then you will hear the answer.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Sentence 1.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "He stopped to look at the picture.",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "The answer is to.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Sentence 2.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "He stopped looking at the picture.",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "The answer is I N G.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Sentence 3.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "She tried calling the bank.",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "The answer is I N G.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Sentence 4.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "She tried to call the bank.",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "The answer is to.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Sentence 5.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "They stopped to eat at the bakery.",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "The answer is to.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Sentence 6.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "They stopped eating at the bakery.",
+          "voice": "reader"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "The answer is I N G.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "The second test is about meaning. Listen to the sentence, and answer yes or no.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Sentence 7.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "The trader stopped to read the message.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "After that, was he reading it?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "Yes. He stopped something else, and he began to read.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Sentence 8.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "The trader stopped reading the message.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "After that, was he reading it?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "No. The reading ended.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Sentence 9.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "Salma tried paying by phone.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Did she pay by phone, to see if it helped?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "Yes. It was an experiment.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Sentence 10.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "Salma tried to pay by phone.",
+          "voice": "reader"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "Do you know that the money went?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "say": "No. It was an effort, and perhaps it failed.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "This is the end of the pronunciation practice.",
+          "voice": "narrator"
+        }
+      ],
+      "markdown": "### 3.9 The weak *to*, and the *-ing* that joins the next word (listen to `05-to-and-ing.mp3`)\n\nPart 04 showed you that *he stopped to talk* and *he stopped talking* say opposite things. In speech the whole difference is two small sounds: a *to* that is almost swallowed, and an *-ing* that runs into the next word. This part teaches you where to listen.\n\n**1. *to* is weak, and the two verbs are strong.**\n\n| Written | What you hear |\n|---|---|\n| refused to take | <span class=\"ipa\">/rɪˈfjuːzd tə ˈteɪk/</span> |\n| agreed to pay | <span class=\"ipa\">/əˈɡriːd tə ˈpeɪ/</span> |\n| offered to show | <span class=\"ipa\">/ˈɒfəd tə ˈʃəʊ/</span> |\n| advised her to try | <span class=\"ipa\">/ədˈvaɪzd ə tə ˈtraɪ/</span> — and *her* loses its *h*, as in Lesson 11 |\n\nIt is <span class=\"ipa\">/tə/</span>, very short. Before a vowel it is <span class=\"ipa\">/tu/</span>, and it joins the next word: *asked him to open it* <span class=\"ipa\">/ˈɑːskt ɪm tu ˈəʊpən ɪt/</span>.\n\n**2. After *stopped*, two *t* sounds become one.**\n\n*Stopped* ends in <span class=\"ipa\">/t/</span> and *to* begins with <span class=\"ipa\">/t/</span>. You do not hear both. *Stopped to talk* comes out as *STOP-tə-TALK*: <span class=\"ipa\">/ˈstɒp tə ˈtɔːk/</span>. The same thing happens in *stopped talking*, so the *t* tells you nothing. The only sign of *to* is one extra, very short beat between the two strong ones.\n\n**3. The *ng* in *-ing* is one sound, and it joins.**\n\nYou met <span class=\"ipa\">/ɪŋ/</span> in Lesson 5: the back of the mouth, and no hard *g* after it. When the next word begins with a vowel, there is no gap:\n\n| Written | What you hear |\n|---|---|\n| mending it | <span class=\"ipa\">/ˈmendɪŋ ɪt/</span> |\n| folding it | <span class=\"ipa\">/ˈfəʊldɪŋ ɪt/</span> |\n| insisted on seeing it | <span class=\"ipa\">/ɪnˈsɪstɪd ɒn ˈsiːɪŋ ɪt/</span> |\n| apologised for asking | <span class=\"ipa\">/əˈpɒlədʒaɪzd fər ˈɑːskɪŋ/</span> — *for* is weak too |\n\nIf you say <span class=\"ipa\">/ˈmendɪŋɡɪt/</span>, with a hard *g*, it becomes *mendin-git*, and a listener hears a word that is not there.\n\n**4. The pair that changes the meaning.**\n\n| | What you hear | It means |\n|---|---|---|\n| He stopped talking. | <span class=\"ipa\">/ˈstɒp ˈtɔːkɪŋ/</span> | after that, he was silent |\n| He stopped to talk. | <span class=\"ipa\">/ˈstɒp tə ˈtɔːk/</span> | after that, he was talking |\n| She tried using it. | <span class=\"ipa\">/ˈtraɪd ˈjuːzɪŋ ɪt/</span> | she used it, to see what would happen |\n| She tried to use it. | <span class=\"ipa\">/ˈtraɪd tə ˈjuːz ɪt/</span> | she wanted to, and perhaps she could not |\n\nDo not listen for the *t*. Listen for the **end** of the second verb. If you hear <span class=\"ipa\">/ɪŋ/</span>, it is *-ing*. If the verb stops clean and there was a short beat before it, it is *to*.\n\nIn the audio you hear each line twice, and then two tests. In the first, say what you heard: *to* or *-ing*. In the second, answer **yes** or **no** to a question about what the sentence means.\n\n**5. Say it yourself.** Record these four, with two strong beats in each and nothing else strong:\n\n1. She offered to show him.\n2. He insisted on seeing it.\n3. He stopped to look.\n4. He stopped looking.\n"
+    },
+    {
+      "number": "06",
+      "slug": "reading-the-news",
+      "title": "The news behind this passage",
+      "minutes": 30,
+      "sheet": true,
+      "audio": false,
+      "markdown": "### 4.1 Where the figures in this passage come from\n\n> **Read this before the table.** Salma, Adam, the traders, the man who mends money and the old\n> woman are not real people. That part is invented. The figures are not. As in Lesson 9, each one is given here with the source that gave\n> it, its date, and how sure it is. Every page below was opened and read on **24 December 2026**.\n\n| The figure or the fact | Who gave it | When | How sure is it |\n|---|---|---|---|\n| about **17%** of the cash in use needs to be replaced every year; in Gaza **none** has been replaced since 2023 | Sami al-Khaldi, a financial expert in Ramallah, in *Mondoweiss* | 14 Oct 2026 | one expert's estimate; the report does not say how he worked it out |\n| **Israel has not let new notes in** | *Mondoweiss* says so in its own words. *Al Jazeera* puts it less strongly: the entry of cash has been severely limited | 14 Oct and 28 Aug 2026 | two reports that agree about who decided, and not quite about how much |\n| commissions on worn notes have risen to **10%**; charging one is an offence, and so is refusing a worn note that is still legal | Ismail al-Thawabta, of Gaza's government media office, in *Mondoweiss* | 14 Oct 2026 | an official's statement: one source, and a party to the conflict |\n| the fee for getting cash has fallen to **0%** — not in the passage, and see 4.3 | the Chamber of Commerce, in a UN report (OCHA) | 18 Sept 2026 | one source, and its own explanation is a surprise |\n| more than **50** bank branches destroyed by Israeli attacks | the Palestine Monetary Authority, in *Al Jazeera* | 28 Aug 2026 | the authority that oversees the banks, speaking about its own field; still one source |\n| you cannot open a wallet without an identity card | people in Gaza City, speaking to *Al Jazeera* by name | 28 Aug 2026 | not a figure at all: it is what happened to them, and that is worth knowing |\n| **72%** of the households asked had trouble reaching markets, and **95%** of those named cash shortages and money problems as a reason — not in the passage | the World Food Programme, in a UN report (OCHA) | asked in Nov, printed 17 Dec 2026 | a survey: people really were asked. It speaks only for the ones who were |\n\nCompare the last column with the one in Lesson 9. There, a count was impossible, because it was dark and raining. Here, most of the lines could be checked by somebody, and only one of them is a survey.\n\n### 4.2 Five pages to open\n\nOpen **two** of these. Read for the **source** and for the **reporting verb**, not for the number.\n\n| Page | Date | What it is |\n|---|---|---|\n| [Mondoweiss](https://mondoweiss.net/2026/10/in-gaza-even-cash-comes-at-a-cost/) | 14 Oct 2026 | the report behind three lines of the table; an outlet that takes the Palestinian side openly, so notice what it says itself and what it lets others say |\n| [Al Jazeera](https://www.aljazeera.com/news/2026/8/28/gaza-forced-to-use-unreliable-online-payments-amid-cash-famine) | 28 Aug 2026 | shoppers and sellers in Gaza City, on paying by phone |\n| [OCHA, December](https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026) | 17 Dec 2026 | a long UN report; search the page for *cash shortages* and read that one paragraph |\n| [OCHA, September](https://www.ochaopt.org/content/humanitarian-situation-report-18-september-2026) | 18 Sept 2026 | the same report three months earlier; search for *cash-out fees* and read two sentences |\n| [Al-Monitor, from AFP](https://www.al-monitor.com/originals/2025/11/tiring-task-repairing-gazas-tattered-banknotes) | 28 Nov 2025 | a woman who mends banknotes in a market in Nuseirat, with glue and a blade; the work in the passage is real, and so is the price of a coin or two |\n\n**The exercise.** For each of your two pages, write down:\n\n1. one figure or fact, and who is named as its source;\n2. two reporting verbs the writer uses, and who each one belongs to;\n3. one thing the page says is not known, or one thing you wanted to know and could not find.\n\n### 4.3 Two commissions, and only one word\n\nIn September, the Chamber of Commerce reported that the commission on getting cash had fallen to **0%**. In October, an official said that the commission on worn notes had risen to **10%**. Both statements can be true. Work out why:\n\n1. In which one does a person have money **in a phone** and want it **in the hand**?\n2. In which one does a person have money **in the hand**, and nobody will take it?\n3. A fee of 0% sounds like good news. The Chamber of Commerce read it another way: there was so little cash that very few people were still trying to get any. Write that in one sentence. Begin with *According to*.\n\nSo before you compare two percentages, ask the second question from Lesson 9: ***what* exactly was counted?** One word can cover two different things.\n\n### 4.4 95% of whom?\n\nLook at the last line of the table again, slowly. Imagine that **100 households** were asked.\n\n1. How many had trouble reaching a market?\n2. Of **those**, 95% named cash shortages and money problems as a reason. About how many households is that?\n3. Your friend writes: *\"95% of families in Gaza have no cash.\"* Give two reasons why the report does not say that.\n\nThe small words *of those* and *of whom* carry the whole sentence. Leave them out and a true figure becomes a false one, and nobody has told a lie.\n\n### 4.5 A reporting verb is an opinion\n\nHere is today's grammar at work in the news. Keep the fact the same and change only the verb:\n\n> The office **\\_\\_\\_\\_\\_\\_** that charging a commission is against the law.\n\n| Verb | What the writer is telling you, without saying it |\n|---|---|\n| *says, reports* | nothing: these are the words, and this is whose they are |\n| *points out* | I think this is true |\n| *admits* | I think it is true, and they would rather not say it |\n| *claims* | I am not sure that it is true |\n| *insists* | somebody has said the opposite, and they will not move |\n| *warns* | something bad may be coming |\n\n1. The passage uses *says* for the expert in Ramallah and *says* for the media office. Change the first one to *admits* and the second one to *claims*. What has changed: the facts, or what you feel about the two speakers?\n2. Which of these verbs are fair for a figure that you have not checked yourself?\n\n*According to* is as quiet as *says*, but it is not a verb, so it needs a different sentence: *According to the office, charging a commission is against the law.* In your own writing, use one of those two until you have a reason to use another.\n\n### 4.6 Who did it?\n\nLesson 9 hunted for passives that hide a doer. There is a second way to lose the doer, and it does not need the passive at all: verbs like *rise, fall, wear out, disappear, run short*.\n\nIn each sentence, put the doer back if somebody decided something. If nobody did, write *nobody: it just happens*. If you cannot tell, write *the passage does not say*.\n\n1. Banknotes wear out.\n2. The notes in Gaza have not been replaced.\n3. Commissions have risen to ten per cent.\n4. More than fifty bank branches have been destroyed.\n5. The connection had gone.\n\nThen find the shortest sentence in the passage's second paragraph, and say what the paragraph would hide without it.\n\n### 4.7 How to write a figure honestly, with one new piece\n\nLesson 9 gave you three pieces: *about*, *according to*, and what is not verified. A survey needs one more — **of whom**:\n\n> **In November**, about 72% **of the households that were asked** had trouble reaching a market, **according to** the World Food Programme.\n\n| Piece | What it does |\n|---|---|\n| *In November* | says when, because next month's figure will be different |\n| *about* | says that this is not exact |\n| *of the households that were asked* | says of whom, so that nobody turns it into everybody |\n| *according to …* | says whose figure it is |\n\nNow write that sentence twice more, with two other figures from 4.1. If the figure does not come from a survey, leave out *of the households that were asked*. You need one of them in part 10.\n"
+    },
+    {
+      "number": "07",
+      "slug": "comprehension",
+      "title": "Comprehension",
+      "minutes": 45,
+      "sheet": true,
+      "audio": true,
+      "markdown": "### Part A — Multiple choice\n\n> This is a full set of ten, with the same kinds of question as last time.\n\n**1. (Factual)** What did the fifth trader say about Salma's note?\n\n- A. That it was false.\n- B. That it was too old to be legal.\n- C. That nobody would accept it from him either.\n- D. That he would take it for a commission.\n\n**2. (Factual)** Why did the trader with the rice stop accepting screenshots?\n\n- A. A customer had used an old one to leave without paying.\n- B. The government had made them against the law.\n- C. They cannot be opened when the connection has gone.\n- D. His daughter had shown him how to make one.\n\n**3. (Negative factual)** According to the passage, all of the following are true of a phone wallet EXCEPT\n\n- A. it holds a balance instead of notes.\n- B. it leaves a record of every transfer.\n- C. it needs an identity card.\n- D. it can send money without a signal.\n\n**4. (Vocabulary in context)** The word \"change\" in the phrase *a handful of change* is closest in meaning to\n\n- A. something different.\n- B. small coins.\n- C. new clothes.\n- D. a new idea.\n\n**5. (Reference)** In the sentence *It had closed one more door*, the word \"It\" refers to\n\n- A. the bakery.\n- B. the note that had lost a corner.\n- C. the new system.\n- D. the old system.\n\n**6. (Inference)** It can be inferred from the passage that when the phone finally buzzed,\n\n- A. the trader decided to accept a screenshot after all.\n- B. the message about Salma's payment had arrived.\n- C. the trader's daughter had finished her exams.\n- D. Adam had sent his sister some money.\n\n**7. (Sentence insertion)** Look at the four letters **[A] [B] [C] [D]** in the passage. Where would this sentence best fit?\n\n> *Not everyone in the mender's queue had even that choice.*\n\n- A. At **[A]**\n- B. At **[B]**\n- C. At **[C]**\n- D. At **[D]**\n\n**8. (Purpose of a paragraph)** Why does the writer include the paragraph that begins \"Some traders will take a worn note for a price\"?\n\n- A. To show that knowing the law does not help Salma to buy food.\n- B. To explain how a commission of ten per cent is worked out.\n- C. To advise readers to pay a commission when they have no choice.\n- D. To prove that the media office's figure is correct.\n\n**9. (Purpose of the whole passage)** What is the writer's main purpose in the whole passage?\n\n- A. To persuade people in Gaza to stop using cash.\n- B. To explain how a torn banknote can be mended.\n- C. To show that any kind of money works only while people agree to accept it.\n- D. To complain that traders refuse notes that are still legal.\n\n**10. (The writer's attitude)** Which word best describes the writer's attitude towards the trader with the rice?\n\n- A. Angry.\n- B. Understanding.\n- C. Suspicious.\n- D. Uninterested.\n\n### Part C — Fill in the blanks\n\nUse these words. There are **two extra words** you will not need.\n\n> *worn · commission · wallet · screenshot · trace · mend · salary · coin · balance*\n\n1. Some traders will take a \\_\\_\\_\\_\\_\\_\\_\\_ note, but not at its full value.\n2. The money they keep for doing this is called a \\_\\_\\_\\_\\_\\_\\_\\_.\n3. Adam advised his sister to try the \\_\\_\\_\\_\\_\\_\\_\\_ on her phone.\n4. The trader would not accept a \\_\\_\\_\\_\\_\\_\\_\\_, because a customer had once cropped one.\n5. With a transfer he could \\_\\_\\_\\_\\_\\_\\_\\_ the money back to the person who had sent it.\n6. The man beside the bakery needed four minutes to \\_\\_\\_\\_\\_\\_\\_\\_ the note.\n7. A monthly \\_\\_\\_\\_\\_\\_\\_\\_ can arrive in an account and never become notes in a hand.\n\n### Part D — Summary\n\nWrite the passage in **two sentences only**.\n\n> Sentence 1 — what Salma tried that day, with at least two of today's verb patterns: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_  \n> Sentence 2 — what a banknote and a message on a screen have in common, according to the writer: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n",
+      "segments": [
+        {
+          "say": "Comprehension, part A. You will hear each question and its four answers. Mark your answer in the silence. You may read the passage while you listen.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Question one. What did the fifth trader say about Salma's note?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A. That it was false.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "B. That it was too old to be legal.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "C. That nobody would accept it from him either.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "D. That he would take it for a commission.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "Question two. Why did the trader with the rice stop accepting screenshots?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A. A customer had used an old one to leave without paying.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "B. The government had made them against the law.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "C. They cannot be opened when the connection has gone.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "D. His daughter had shown him how to make one.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "Question three. According to the passage, all of the following are true of a phone wallet EXCEPT",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A. it holds a balance instead of notes.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "B. it leaves a record of every transfer.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "C. it needs an identity card.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "D. it can send money without a signal.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "Question four. The word change, in the phrase a handful of change, is closest in meaning to",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A. something different.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "B. small coins.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "C. new clothes.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "D. a new idea.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "Question five. In the sentence, It had closed one more door, the word It refers to",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A. the bakery.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "B. the note that had lost a corner.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "C. the new system.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "D. the old system.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "Question six. It can be inferred from the passage that when the phone finally buzzed,",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A. the trader decided to accept a screenshot after all.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "B. the message about Salma's payment had arrived.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "C. the trader's daughter had finished her exams.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "D. Adam had sent his sister some money.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "Question seven. Look at the four letters A B C D in the passage. Where would this sentence best fit? Not everyone in the mender's queue had even that choice.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "Question eight. Why does the writer include the paragraph that begins, Some traders will take a worn note for a price?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A. To show that knowing the law does not help Salma to buy food.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "B. To explain how a commission of ten per cent is worked out.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "C. To advise readers to pay a commission when they have no choice.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "D. To prove that the media office's figure is correct.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "Question nine. What is the writer's main purpose in the whole passage?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A. To persuade people in Gaza to stop using cash.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "B. To explain how a torn banknote can be mended.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "C. To show that any kind of money works only while people agree to accept it.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "D. To complain that traders refuse notes that are still legal.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "Question ten. Which word best describes the writer's attitude towards the trader with the rice?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "say": "A. Angry.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "B. Understanding.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "C. Suspicious.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "say": "D. Uninterested.",
+          "voice": "reader"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "pause": 6
+        },
+        {
+          "say": "This is the end of part A.",
+          "voice": "narrator"
+        }
+      ]
+    },
+    {
+      "number": "08",
+      "slug": "true-false",
+      "title": "True or false",
+      "minutes": 15,
+      "sheet": true,
+      "audio": true,
+      "markdown": "### Part B — True / False\n\nWrite **T** or **F**. If it is false, write the sentence correctly.\n\n1. The fifth trader told Salma that her note was false. \\_\\_\\_\\_\n2. According to the media office, a trader is allowed to refuse a worn note that is still legal. \\_\\_\\_\\_\n3. The trader with the rice could trace a transfer, but he could not trace a picture. \\_\\_\\_\\_\n4. The man beside the bakery promises that every shop will take his work. \\_\\_\\_\\_\n5. The old woman's phone had buttons, and her note had lost a corner. \\_\\_\\_\\_\n6. The boy at the tea stall took the note because he did not see that it had been mended. \\_\\_\\_\\_\n",
+      "segments": [
+        {
+          "say": "Part B. True or false. Write T or F for each sentence. If it is false, say the correct sentence aloud.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "One. The fifth trader told Salma that her note was false.",
+          "voice": "reader"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "say": "Two. According to the media office, a trader is allowed to refuse a worn note that is still legal.",
+          "voice": "reader"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "say": "Three. The trader with the rice could trace a transfer, but he could not trace a picture.",
+          "voice": "reader"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "say": "Four. The man beside the bakery promises that every shop will take his work.",
+          "voice": "reader"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "say": "Five. The old woman's phone had buttons, and her note had lost a corner.",
+          "voice": "reader"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "say": "Six. The boy at the tea stall took the note because he did not see that it had been mended.",
+          "voice": "reader"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "say": "This is the end of part B.",
+          "voice": "narrator"
+        }
+      ]
+    },
+    {
+      "number": "09",
+      "slug": "speaking",
+      "title": "Speaking",
+      "minutes": 25,
+      "sheet": true,
+      "audio": true,
+      "segments": [
+        {
+          "say": "Speaking practice. Record your answer to each question on your phone. You have a few seconds to think, and then forty-five seconds to speak.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Question one. Tell the story of Salma's morning in your own words. Use at least four verbs from today with their partners, for example refused to, offered to, insisted on and advised her to.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "say": "Begin speaking now.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 45
+        },
+        {
+          "say": "Question two. You are selling something, and a customer shows you a cropped screenshot instead of an official message. What do you say? Say what you agree to do, what you refuse to do, and what you insist on. Be polite.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "say": "Begin speaking now.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 45
+        },
+        {
+          "say": "Question three. Cash or a phone wallet: which works better where you live? Give one reason for each. Then name one person who would be left out if everybody stopped using cash.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "say": "Begin speaking now.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 45
+        },
+        {
+          "say": "This is the end of the speaking practice.",
+          "voice": "narrator"
+        }
+      ],
+      "markdown": "### 6.1 Speaking (record each answer, 45 seconds)\n\n1. Tell the story of Salma's morning in your own words. Use at least **four verbs from today with their partners**, for example *refused to*, *offered to*, *insisted on* and *advised her to*.\n2. You are selling something, and a customer shows you a **cropped screenshot** instead of an **official** message. What do you say? Say what you **agree to** do, what you **refuse to** do, and what you **insist on**. Be polite.\n3. Cash or a phone wallet: which works better where you live? Give one reason for each. Then name one person who would be left out if everybody stopped using cash.\n\n**Useful sentence starters:**\n\n- *I'm sorry, but I can't agree to \\_\\_\\_\\_.*\n- *I'm happy to \\_\\_\\_\\_, but I must insist on \\_\\_\\_\\_ing \\_\\_\\_\\_.*\n- *It is easy to crop a picture. A transfer is easy to trace.*\n- *I have stopped \\_\\_\\_\\_ing, because \\_\\_\\_\\_.*\n- *If everybody stopped using cash, \\_\\_\\_\\_ would not be able to \\_\\_\\_\\_.*\n"
+    },
+    {
+      "number": "10",
+      "slug": "writing",
+      "title": "Writing",
+      "minutes": 35,
+      "sheet": true,
+      "audio": false,
+      "markdown": "### 6.2 Writing — \"What They Said When I Tried to Pay\" (8–10 sentences)\n\nWrite about **one time** you tried to buy, pay for or return something, and somebody said no, or said wait. It does not have to be about money. A library book, a cable or a wrong size is just as good.\n\nDo not write down everybody's exact words. Report them, and choose the verb that shows **what each person was doing**: *refused to*, *offered to*, *apologised for*, *insisted on*, *advised me to*.\n\n**Model answer (copy the shape, change the words):**\n\n> Last month I tried to pay for a phone charger with a worn fifty-shekel note. The trader held it up to the light and refused to take it. He apologised for saying no, because he knew my family. I offered to pay by phone instead, and he agreed to wait for the official message. The connection was slow, so he stopped to make tea for both of us. After ten minutes he advised me to try again from the door, where the signal was better. I avoided showing him a screenshot, because I knew what he would say. At last his phone buzzed, and he admitted that he had been a little worried. I still have the note. About seventeen per cent of banknotes need to be replaced every year, according to a financial expert in Ramallah, and mine is certainly one of them.\n\nLook at three choices in it. He **stopped to make** tea: he stopped what he was doing, and the tea is what began. I **avoided showing** him: *avoid* takes *-ing*. And the last sentence but one is short on purpose, because a long line of patterns needs somewhere to rest.\n\n**Checklist before you send it:**\n\n- [ ] My story has 8–10 sentences.\n- [ ] I used at least **five verbs** from today, and they come from **all four patterns** (verb + *to*, verb + *-ing*, verb + person + *to*, verb + preposition + *-ing*).\n- [ ] I used *stop* or *try* once **on purpose**, and I can say what the other form would mean.\n- [ ] I wrote **one figure** the honest way: *about … according to …*, and *of whom* if it comes from a survey.\n- [ ] No *refused taking*, no *insisted to see*, no *wants that he goes*.\n- [ ] I used at least **5 new words** from section 2.1.\n- [ ] I used at least **2 words** from Lesson 11 (*screenshot, crop, admit, trace, official*).\n"
+    },
+    {
+      "number": "11",
+      "slug": "review",
+      "title": "Review and self-report",
+      "minutes": 30,
+      "sheet": true,
+      "audio": true,
+      "segments": [
+        {
+          "say": "Review. Listen to the passage once more if you need it, and then answer these two questions with no text in front of you.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "Question one. Why did Salma and the trader have to wait, and how did the waiting end?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 12
+        },
+        {
+          "say": "Question two. Why does the writer say that money has always been a promise?",
+          "voice": "narrator"
+        },
+        {
+          "pause": 12
+        },
+        {
+          "say": "This is the end of the review.",
+          "voice": "narrator"
+        }
+      ],
+      "markdown": "### 7.1 Listen again (no text)\n\n1. Why did Salma and the trader have to wait, and how did the waiting end?\n2. Why does the writer say that money has always been a promise?\n\n### 7.2 Mini-quiz (12 marks)\n\n1. What comes after each of these: *refuse*, *avoid*, *insist*? \\_\\_\\_\\_\\_\\_\\_\\_\n2. In *he told her to avoid folding it*, which verb chose *to avoid*, and which verb chose *folding*? \\_\\_\\_\\_\\_\\_\\_\\_\n3. What is the difference between *he stopped to talk* and *he stopped talking*? \\_\\_\\_\\_\\_\\_\\_\\_\n4. You press a switch three times to see if the light comes on. Did you *try pressing* it, or *try to press* it? \\_\\_\\_\\_\\_\\_\\_\\_\n5. Correct it: *He insisted to see the official message.* \\_\\_\\_\\_\\_\\_\\_\\_\n6. Report it with one verb: *\"I'm sorry I'm late.\"* → She \\_\\_\\_\\_\\_\\_\\_\\_\n7. Correct it: *She wants that he mends the note.* \\_\\_\\_\\_\\_\\_\\_\\_\n8. How do you say *to* in *refused to take*? And how do you say *for* in *apologised for asking*? \\_\\_\\_\\_\\_\\_\\_\\_\n9. 72% of the households had trouble reaching markets, and 95% named cash shortages. 95% **of whom**? \\_\\_\\_\\_\\_\\_\\_\\_\n10. Why is it hard to **trace** a **cropped screenshot**? Answer in one sentence. \\_\\_\\_\\_\\_\\_\\_\\_\n11. Write one sentence with **commission** and one with **mend**.\n12. Tell the story of the passage in two sentences, from memory.\n\n### 7.3 Lesson 13 self-report\n\n| Question | Answer |\n|---|---|\n| Minutes studied this week | |\n| Hardest part (listening / reading / vocabulary / grammar / the news part / speaking / writing) | |\n| Verbs I can now use with the right partner, without thinking | |\n| Verbs I still have to stop and check | |\n| Words from Lesson 11 I had forgotten | |\n| When I hear *he stopped to talk* and *he stopped talking*, can I tell which is which? Always / usually / only if I hear it twice / not yet | |\n| **Was the passage the right length?** It is about 600 words, a hundred more than Lesson 12. How many minutes did the first reading with the text take? Too long, about right, or could it be longer? | |\n| Was the subject of this lesson too close this week? Say so plainly if it was. | |\n| One thing I want to repeat next week | |\n"
+    },
+    {
+      "number": "12",
+      "slug": "answer-key",
+      "title": "Answer key and teacher notes",
+      "minutes": 10,
+      "sheet": true,
+      "audio": false,
+      "css_id": "answer-key",
+      "markdown": "**Listening:** L1 — four; it was a twenty-shekel note, as soft as cloth, with a strip of old tape down the middle · L2 — in the spring a customer had cropped an old screenshot and walked out with a sack of flour · L3 — he mended the note in four minutes, charged one coin, and told her to avoid folding it · L4 — an old woman, with a phone that had buttons and a note that had lost a corner\n\n**Part A (MCQ):** 1-C · 2-A · 3-D · 4-B · 5-C · 6-B · 7-D · 8-A · 9-C · 10-B\n\n*Why 1 is* **C**: *He said that nobody would accept it from him either.* **A** is the trap, because the passage uses the same word: *He did* **not** *say that it was false.* **B** is never said by a trader; the passage says that a worn note can still be legal. **D** is what *some traders* do in the third paragraph, not what the fifth one said.\n\n*Why 2 is* **A**: *a customer cropped an old one and walked out with a sack of flour.* He left without paying. **B** mixes this up with the law about commissions. **C** is the connection problem, which belongs to Salma's phone that morning. **D** uses his daughter, who is only in the story because of her exams.\n\n*Why 3 is* **D**: a transfer moves money *when there is a signal*, and a wallet *needs a charged battery, a signal and an identity card*. The word EXCEPT asks for the false one. **A**, **B** and **C** are in the fourth and seventh paragraphs, nearly word for word.\n\n*Why 4 is* **B**: the boy sold her a glass of tea and gave her something back, so *change* is the money you get back when you pay too much. **A** is the commonest meaning of the word, and it is the trap. **C** is also a real meaning (*a change of clothes*), and nobody in the passage changes their clothes.\n\n*Why 5 is* **C**: the sentence before is *the new system had not replaced the old one*. Its subject is *the new system*, and *It* carries on with the same subject. **D** is the trap: *the old one* is nearer, but the old system did not close a door to her. It is the only one she could use. **B** is hers, but a note closes nothing.\n\n*Why 6 is* **B**: the trader insisted on seeing the official message, they waited for the connection, and when the phone buzzed *they both laughed*. The passage never says *the message arrived*. You put it together. **A** is wrong because nothing in the passage changes his mind about screenshots. **C** borrows the exams from their conversation. **D** borrows Adam, who only gave her advice.\n\n*Why 7 is* **[D]**: *that choice* needs a choice just before it, and the paragraph before **[D]** has one: the phone or cash. *The mender's queue* needs a mender we have already met, and then *Behind Salma stood an old woman* shows us who had no choice at all. At **[A]** and **[B]** there is no mender yet. **[C]** is the place that looks right and is not: the mender arrives in the sentence *after* **[C]**, so nobody can be in his queue before it.\n\n*Why 8 is* **A**: the paragraph gives the law, and then turns it over in its last two sentences: *Salma knew this. She also knew that you cannot buy lentils with a law.* The end of a paragraph is where its purpose usually is. **B** is never explained. **C** is the opposite of what the media office says. **D** is a job the passage does not do. It says whose figure it is and leaves it there.\n\n*Why 9 is* **C**: the last paragraph says it twice, once for paper (*what the next person agrees it is worth*) and once for the phone (*So is a message on a screen*). The four traders, the screenshot, the mender and the tea boy are all examples of somebody agreeing or not agreeing. **A** is argued against in the seventh paragraph. **B** is one paragraph. **D** is the trap: refusing a legal note is against the law, but the writer lets the traders explain themselves and does not blame them.\n\n*Why 10 is* **B, understanding**: look at the details the writer chose. He *was polite*. He has a reason, and it cost him a sack of flour. He waits with her for twenty-five minutes, talks about his daughter, and laughs when she does. **C** is the trap: *he* is suspicious, of screenshots. The writer is not suspicious of him. **A** would need a word that blames him, and there is none.\n\n**Part B (True/False):**\n\n1. F — He did not say that it was false. He said that nobody would accept it from him either.\n2. F — It says that refusing a worn note that is still legal is against the law too.\n3. T\n4. F — He never promises that a shop will take his work.\n5. T\n6. F — He turned it over, found the new tape, and smiled. He took it all the same.\n\n**Part C (Fill in the blanks):** 1. worn · 2. commission · 3. wallet · 4. screenshot · 5. trace · 6. mend · 7. salary  \n*(Extra words: coin, balance)*\n\n**Part D (Summary), one possible answer:** Four traders refused to take Salma's worn note, so she tried paying by phone, waited for the message, and had the note mended. A banknote and a message on a screen are both promises, and each one is worth only what the next person agrees it is worth.\n\n**2.4 A (Opposites):** 1. accept, agree to · 2. new · 3. tear, break · 4. give way · 5. customer\n\n**2.4 B (Odd one out):** 1. tape (the others are money) · 2. salary (the others are the mender's tools) · 3. wallet (the others are things people do with words)\n\n**2.4 C (Lesson 11):** 1. official · 2. cropped · 3. trace · 4. screenshot · 5. admitted\n\n**2.4 D:** 1. a *balance* is what is in the account now, wherever it came from; a *salary* is the money that arrives every month for a job · 2. teacher judgement: *mend* when the thing is still good apart from the tear, *replace* when it will tear again · 3. because nobody will take their note at its full value, or because their money is in a phone and they need it in the hand\n\n**Come back to (quick practice):** 1. he would wait for the message · 2. she had never paid by phone · 3. not to fold it (*to avoid folding it* is also correct)\n\n**3.8 A:** 1. to take · 2. moving · 3. to trace · 4. mending · 5. folding · 6. to lose\n\n**3.8 B:** 1. on reading · 2. for keeping · 3. for mending · 4. without paying\n\n**3.8 C:** 1. Adam advised Salma to try the wallet. · 2. Salma asked the man to look at the note. · 3. The man told Salma not to fold it, or *to avoid folding it*. · 4. The trader wants his daughter to pass her exams.\n\n**3.8 D:** 1. The trader apologised for keeping her waiting. · 2. The man refused to join halves of two different notes. · 3. Adam offered to carry the rice for her. · 4. The trader insisted on seeing the official message. · 5. The customer admitted cropping the screenshot. (*admitted that he had cropped it* is also correct, and it is the Lesson 11 way.)\n\n**3.8 E:** 1. Yes. He stopped something else, and the talking began. · 2. No. The talking ended. · 3. Yes. It was an experiment, to see if it would help. · 4. No. It was an effort, and the sentence does not say if it worked.\n\n**3.8 F:** 1. refused **to trace** · 2. wants **the trader to wait** five minutes · 3. insisted **on seeing** · 4. suggested **paying** by phone, or advised **her to pay** (*suggested that she pay* is also correct) · 5. told her to avoid **folding** it: *told* chose *to avoid*, and *avoid* chose *folding*\n\n**3.9 tests (part 05):** First test — 1. to · 2. -ing · 3. -ing · 4. to · 5. to · 6. -ing. Second test — 7. yes · 8. no · 9. yes · 10. no\n\n**4.3 (two commissions):** 1. the 0%: getting cash out of a balance · 2. the 10%: giving a worn note · 3. for example: *According to the Chamber of Commerce, the fee fell to zero because there was so little cash that few people were still trying to get any.* A price can fall because a thing is easy to get, and it can also fall because people have stopped asking.\n\n**4.4 (95% of whom?):** 1. 72 · 2. about 68 (95% of 72) · 3. any two of these: it is 95% *of the households that had trouble*, not of all of them; they named cash shortages *and* money problems, which is not the same as having no cash; only some households were asked; and it was one month, November\n\n**4.5 (reporting verbs):** 1. only what you feel about the speakers; the facts are the same in both versions, and that is why this is worth noticing · 2. *says* and *reports*, and also *according to* if you change the sentence. The other verbs all tell the reader something more, so you have to know something more.\n\n**4.6 (who did it?):** 1. nobody: it just happens · 2. Israel has not let new notes in · 3. the traders who charge them; *have risen* makes it sound like the weather · 4. Israeli attacks destroyed them; the passage names the doer · 5. the passage does not say. The shortest sentence is *Israel has not let new notes in.* Without it, the paragraph would say that nothing was replaced, and a reader could think that somebody forgot.\n\n**Mini-quiz:** 1. *refuse to do*, *avoid doing*, *insist on doing* · 2. *told* chose *to avoid*; *avoid* chose *folding* · 3. *stopped to talk*: the talking began; *stopped talking*: the talking ended · 4. *try pressing*: it is easy to do, and you want to see what happens · 5. He insisted **on seeing** the official message. · 6. apologised for being late · 7. She wants **him to mend** the note. · 8. both are weak: <span class=\"ipa\">/tə/</span> and <span class=\"ipa\">/fə/</span>, or <span class=\"ipa\">/fər/</span> before a vowel, as in this example · 9. of the households that had trouble reaching markets · 10. for example: *The name, the date or the number may have been cut off, so there is nothing to follow back.* · 11–12. teacher judgement\n\n### Teacher Notes {: #teacher-notes }\n\n**What this lesson is, and the line it walks.** The story is written: Salma, Adam, the traders, the mender, the old woman and the boy are invented, and so are the shops. The figures are real. Each one was opened again on 24 December 2026, the day the lesson was finished, and part 06 gives its source, its date and how sure it is. The subject is worn banknotes and phone wallets, which is part of many people's week in Gaza. It was chosen because it is about what people work out and repair. If the week is too close for it, part 06 stands on its own, and the passage can wait.\n\n**What changed from Lesson 12, and what did not.** The passage is 631 words against 530. That is the first real rise since Lesson 6, and it was choice (b) in Lesson 12's own self-report. It will hold at about 600 for Lessons 14 and 15, so the next step up is in the argument and not in the length. Question 7.3 asks for her reading time: that number, more than her opinion, says whether the length is right. The question set has not moved: ten questions, the same order. There are thirteen parts and seven sessions again, the shape of Lesson 9, because part 06 is back.\n\n**Why verb patterns, and why now.** She already uses them. *Asked everyone not to forward* was in Lesson 11, and *need to be replaced* was in Lesson 9. What she has not had is the idea that the first verb decides. It is also the cheapest way to make reported speech sound like a person: *he said that he was sorry* and *he apologised for disappointing her* report the same moment, and the second one is B2.\n\n**The one real difficulty.** There is no rule that predicts the pattern, and it is kinder to say so. Arabic uses *أن* + verb for nearly all of these, so *رفض أن يأخذ* and *تجنّب أن يطوي* look the same to her, and English splits them. Two things help. First, learn the verb with its partner, as one piece. Second, use the *masdar*: where Arabic naturally puts a noun after a preposition, *أصرّ على رؤية*, English will have a preposition and *-ing*. Do not give her a longer list. The thirty or so verbs in 3.2 to 3.5 are enough for this level.\n\n**Why the pronunciation part matters.** *He stopped to talk* and *he stopped talking* say opposite things, and the *to* that separates them is one very short beat. The two tests in part 05 are different on purpose. The first asks what she heard. The second asks what it means, and that is the one that shows whether 3.6 has gone in.\n\n**A note on part 06.** Section 4.3 is the one to protect. Two true statements, one word (*commission*), and figures of 0% and 10%: they measure two different fees. Section 4.4 does the same work with *of whom*. Section 4.5 is this lesson's grammar turned into reading: once she knows that *insist* and *admit* carry a judgement, she will see it in every newspaper, in Arabic as well as in English.\n\n**A note on spaced recall.** The five Lesson 11 words are *screenshot, crop, admit, trace, official*. All five are in the passage and at the end of `03-vocabulary.mp3`, and this time each one is also used in exercises: 2.4 C, 3.8, Part C, the speaking and the mini-quiz. The last lessons kept recalled words in the passage and hardly anywhere else, and that was not enough. Lesson 12's words are due back in Lesson 14, and this lesson's in Lesson 15.\n\n**Success criteria for Lesson 13.** The student should be able to:\n\n- answer L1–L4 correctly on the second hearing;\n- put the right shape after *refuse, agree, offer, keep, stop, avoid, advise, ask, insist on* and *apologise for*;\n- say what each verb in a chain decides (*told her to avoid folding it*);\n- say the difference between *stop to do* and *stop doing*, and between *try to do* and *try doing*;\n- hear *to* or *-ing* after *stopped*, and say what the sentence means;\n- report a line of speech with one verb that shows what the speaker was doing;\n- say *of whom* about any percentage, before repeating it;\n- use 10 of the 14 key words in sentences of her own.\n\n**If it is too easy:** add the *to* that is a preposition, *I look forward to* **hearing** *from you*, which she will need at the end of every formal email. It looks like 3.2 and behaves like 3.5. Leave *get used to* alone: Lesson 15 is about it.\n**If it is too hard:** teach 3.1 to 3.4 this week and stop. Leave the prepositions (3.5) and the trap (3.6) for the beginning of next week, and use only the first test in part 05.\n\n**What comes next.** Lesson 14 is about rubble and what it is turned into, with *must have been* and *can't have been*: working out what happened from what is left. Lesson 15 comes back to this lesson's grammar with *remember*, *forget* and *regret*, which take both shapes, as *stop* and *try* do here.\n"
+    },
+    {
+      "number": "13",
+      "slug": "passage-slow",
+      "title": "The passage, read slowly",
+      "minutes": 15,
+      "sheet": false,
+      "audio": true,
+      "segments": [
+        {
+          "say": "Slow version. The passage, read slowly, one time.",
+          "voice": "narrator"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "By ten in the morning, four traders had refused to take Salma's banknote. It was a twenty-shekel note, as soft as cloth, with a strip of old tape down the middle. The fifth trader held it up to the light, apologised for disappointing her, and gave it back. He did not say that it was false. He said that nobody would accept it from him either.\n\nPaper money is paper, and paper wears out. A financial expert in Ramallah says that about seventeen per cent of the cash in use needs to be replaced every year, and that in Gaza none has been replaced since the war began in 2023. Israel has not let new notes in. So the same notes keep moving from hand to hand, growing thinner, until the worst of them stop being money at all.\n\nSome traders will take a worn note for a price. The government media office in Gaza says that these commissions have risen to ten per cent, and that it is against the law to charge one, or to refuse a worn note that is still legal. Salma knew this. She also knew that you cannot buy lentils with a law.\n\nHer brother Adam had advised her to try the wallet on her phone. It holds a balance instead of notes, and a transfer moves part of that balance to somebody else in seconds, when there is a signal. At the next shop she agreed to pay that way. She chose rice, lentils and soap, typed the trader's number, pressed send, and watched a small circle turn. The connection had gone.\n\nThe trader was polite, but he insisted on seeing the official message before she left with the bag. Salma offered to show him a screenshot. He admitted that he had stopped accepting screenshots in the spring, when a customer cropped an old one and walked out with a sack of flour. He could trace a transfer, he said. He could not trace a picture. So they stood on either side of the rice for twenty-five minutes and talked about his daughter's exams, and when the phone finally buzzed they both laughed.\n\nBeside the bakery sits a man who mends money. He has a lamp, a blade and a roll of clear tape. He refuses to join halves of two different notes, and he never promises that a shop will take his work. Salma asked him to look at the twenty. He spent four minutes mending it, charged her one coin, and told her to avoid folding it.\n\nIs the phone the answer, then? Often it is. A balance cannot tear, and every transfer leaves a record. But a wallet needs a charged battery, a signal and an identity card, and the people who have lost all three are usually the people who have lost the most. Cash is no easier to reach. Israeli attacks have destroyed more than fifty bank branches, according to the Palestine Monetary Authority, so a salary that arrives in an account may never become notes in a hand.\n\nBehind Salma stood an old woman with a phone that had buttons and a note that had lost a corner. For her, the new system had not replaced the old one. It had closed one more door.\n\nOn the way home Salma tried using the note once more, at a tea stall. The boy turned it over, found the new tape, and smiled. \"This one has been to the doctor,\" he said, and he gave her a glass of tea and a handful of change.\n\nA banknote is worth what the next person agrees it is worth. So is a message on a screen. Money has always been a promise. In Gaza, you can see where it has been mended.",
+          "voice": "slow"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "say": "This is the end of the slow version.",
+          "voice": "narrator"
+        }
+      ]
+    }
+  ]
+}
