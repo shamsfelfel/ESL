@@ -77,6 +77,9 @@ Four rules hold for the whole course:
 | 10 | Past perfect | First and second conditional → the third conditional, for a past that did not happen |
 | 11 | Reported speech | The passive → the reporting passive (*it is said that*, *was said to have*), which passes on a claim with no source |
 | 12 | Relative clauses, defining and non-defining | Past perfect → the past perfect continuous, for how long something had been going on |
+| 13 | Verb patterns: verb + *to*, verb + *-ing*, and *stop* and *try*, which take both | Reported speech → reporting verbs with a pattern of their own (*offered to show*, *insisted on seeing*) |
+| 14 | Deductions about the past: *must have*, *might have*, *can't have* | Relative clauses → the short form (*rubble sorted by hand*, *the wall facing the road*) |
+| 15 | *used to*, *be used to*, *get used to*, and *I wish* | Verb patterns → *remember*, *forget* and *regret*, which also change their meaning with the form |
 
 Every tense therefore gets at least two turns: the lesson that introduces it,
 the later lesson that comes back to it, and usually a third appearance in a
@@ -98,6 +101,12 @@ it and a number with no source beside it are the same problem, and noticing
 either one is the same skill. The passive voice is taught in the same lesson for
 that reason, not by coincidence.
 
+Lessons 13, 14 and 15 follow the same rule. They are about life in Gaza at the
+end of 2026 — worn banknotes, cleared rubble, and the way back into a lecture
+hall — so part 06 returns in each of them, and every figure was checked again on
+the day its lesson was built. A figure like that goes out of date: the date
+printed beside it is part of the figure.
+
 ## Lessons
 
 | Lesson | Title | Level | Topic | New in this lesson | Status |
@@ -114,13 +123,16 @@ that reason, not by coincidence.
 | [Lesson 10](lessons/lesson-10/README.md) | [An Hour Too Late](lessons/lesson-10/README.md) | B1+ | A shop's accounts, a disk that failed, and a backup that finished too late | The past perfect against the past simple, with *by the time*, *already*, *just* and *never … before*; the third conditional, the same form doing a second job; the weak *had*, the `'d` and *would have* said as *woulda*. 520-word passage. | Complete |
 | [Lesson 11](lessons/lesson-11/README.md) | [The Message That Changed Twice](lessons/lesson-11/README.md) | B1+ | A claim about a deadline, three groups it travelled through, and who said it first | Reported speech: *say* against *tell*, the backshift into the past perfect, reported questions with *if* and *whether*, *told me to* and *asked me not to*; the reporting passive, which passes on a claim with no source; the quick *said*, *told her* as one word, and the *that* you do not hear. 525-word passage. | Complete |
 | [Lesson 12](lessons/lesson-12/README.md) | [The Room That Keeps the Light](lessons/lesson-12/README.md) | B1+ → B2 | A computer room that opens on the hours there is power, and the people in it | Relative clauses — *who*, *which*, *that*, *whose*, *where*, the object pronoun that can be left out, and the non-defining clause between two commas; *which* commenting on a whole clause, the first B2 structure in the course; the past perfect continuous; the stop and fall you can hear at a comma. 530-word passage. | Complete |
+| [Lesson 13](lessons/lesson-13/README.md) | [The Note Nobody Would Take](lessons/lesson-13/README.md) | B1+ → B2 | A worn banknote, a wallet on a phone, and what makes either of them money | Verbs that choose what follows them — verb + *to*, verb + *-ing*, verb + person + *to*, verb + preposition + *-ing*; *stop* and *try*, which take both and change their meaning; reporting verbs such as *offered to* and *insisted on*; the weak *to* and the joined *-ing*. The first passage at about 600 words: 631. | Complete |
+| [Lesson 14](lessons/lesson-14/README.md) | [The Wall That Became a Road](lessons/lesson-14/README.md) | B1+ → B2 | A street mapped before the crusher arrives, and what broken walls can still tell you | Deductions about the past with *must have*, *might have* and *can't have*, kept apart from *had to* and *should have*; the short form of a relative clause; *must have been* said as *must've-bin* — and two United Nations figures for one pile of rubble, with the work of finding out why they differ. 597-word passage. | Complete |
+| [Lesson 15](lessons/lesson-15/README.md) | [Getting Used to a Chair](lessons/lesson-15/README.md) | B1+ → B2 | A first semester back in a lecture hall, and what the phone did better | *Used to* for a habit that is over, *be used to* for what is normal now, *get used to* for the change between them; *I wish* for now and for what is too late; *remember*, *forget* and *regret* with both forms; and *yoosta*, the one sound all three share. 622-word passage. | Complete |
 
 **The question set is now complete.** Ten questions, eight types, introduced one
 at a time across five lessons. From Lesson 6 nothing new is added to the format;
 only the text gets harder. That was the promise made in Lesson 1, and it has now
-been kept for seven lessons running.
+been kept for ten lessons running.
 
-### The length stops climbing at Lesson 6
+### The length holds from Lesson 6, and takes one step at Lesson 13
 
 The first five passages ran 185, 244, 320, 400, 481 words — about a quarter
 longer every week, and 2.6 times longer in five weeks. That is faster than
@@ -143,15 +155,19 @@ everything except length —
 The question set does not move at all, so none of the new difficulty is spent on
 working out what is being asked.
 
-Whether the length rises after Lesson 12 is still a question about the student
-rather than about the material, and it is still hers to answer. Lessons 9, 10
-and 11 each ask it in the self-report. Lesson 12 asks it so that the answer can
-be used: how many minutes her first reading with the text took, how many words
-she had to look up, and one choice for Lesson 13 — about 530 words, about 600,
-about 700 (the length of a real TOEFL passage), or shorter for now. Lesson 13's
-length comes from that answer, not from a plan made before it. Later lessons
-are built at most four lessons ahead of the student, so each one can still
-answer the mistakes she is actually making.
+**Lessons 13 to 15 take one step up, to about 600 words: 631, 597, 622.** It is
+the smallest step that Lesson 12's self-report offers her, and it happens once:
+three lessons at the new length, with the same ten questions. Within them it is
+the grammar that rises — verb patterns, deductions about the past, and *used to*
+against *be used to* and *get used to*.
+
+Whether the length stays there is a question about the student rather than about
+the material, and it is hers to answer. Lessons 13 and 15 ask it in the
+self-report. Lesson 15 also asks two things that the next lessons are to be
+written from: whether the subject should stay close to home, and which grammar
+of the last three lessons to teach again. Later lessons are built at most four
+lessons ahead of the student, so each one can still answer the mistakes she is
+actually making.
 
 ## Tests
 
@@ -168,8 +184,7 @@ course promised when Test 1 said a far longer reading passage would follow
 Lesson 8: its reading passage is 560 words and its listening talk about 300, both
 new, and the key maps each weak item to the lesson that teaches it. It is a
 **progress test against this course**, not a TOEFL score. What the course needs
-next is a third test after Lesson 12, and Lesson 13's length, which is waiting
-on her self-report.
+next is a third test: nothing after Lesson 8 has been tested yet.
 
 Both of Progress Test 1's texts are ones she has never seen, so nothing in it
 can be answered from memory of the lessons. It is a **progress test against this
@@ -186,7 +201,7 @@ from that lesson's own vocabulary, so nothing in them is new, and each is a
 single HTML file with no libraries — they open from the app, from the folder or
 from a phone with no connection, and the puzzles remember where you stopped.
 
-**Lessons 1 to 5 have two games each. Lessons 6 to 12 have five.**
+**Lessons 1 to 5 have two games each. Lessons 6 to 15 have five.**
 
 | No. | Game | What it drills | Direction |
 |---|---|---|---|
@@ -197,9 +212,9 @@ from a phone with no connection, and the puzzles remember where you stopped.
 | 17 | Cryptogram | One substitution cipher across all 14 key words, clued by their English meanings | Spelling, plus deduction — every letter stands for the same letter in every word |
 
 The numbers in the first column are those of the twelve-part lessons — 6 to 8
-and 10 to 12. A game is numbered after the lesson's last part, so Lesson 9 —
-which has thirteen parts rather than twelve — carries the same five games as
-14 to 18.
+and 10 to 12. A game is numbered after the lesson's last part, so Lessons 9, 13,
+14 and 15 — which have thirteen parts rather than twelve — carry the same five
+games as 14 to 18.
 
 They are generated by `build.py` from the `vocabulary` block in `lesson.json`,
 never written by hand, so a game cannot drill a word the lesson does not teach.
@@ -222,7 +237,7 @@ seventy more words, and that is a separate decision.
 this repository as an installable offline app, from the files in this repository
 — there is no separate copy of the course to keep in step.
 
-- It lists every lesson and the test, and inside each one every numbered part.
+- It lists every lesson and both tests, and inside each one every numbered part.
 - Each part has a **Save** button that states its size before she presses it.
   Saving is always a choice: nothing downloads on its own, because data costs
   money.
@@ -262,8 +277,8 @@ worker:
 | `esl-<hash>` | the app shell. The worker fills it and clears it. The name is a content hash, so a rebuild that changes nothing re-downloads nothing. |
 | `esl-content-v1` | the PDFs and audio **she chose** to save. `app/app.js` owns it; the worker reads it and never writes to or empties it. A file she paid data for must not disappear on an update — not on this app's update, and not on a sibling course's. |
 
-`lessons/` and `tests/` are deliberately not precached: a hundred and fifty
-PDFs and a hundred and twenty MP3s are a download she makes one part at a
+`lessons/` and `tests/` are deliberately not precached: nearly two hundred PDFs
+and more than a hundred and fifty MP3s are a download she makes one part at a
 time, not something an install does to her connection behind her back.
 
 Two more settings follow from how the course is used. Ranged requests are
@@ -297,6 +312,9 @@ lesson folder: [Lesson 1](lessons/lesson-01/README.md),
 [Lesson 10](lessons/lesson-10/README.md),
 [Lesson 11](lessons/lesson-11/README.md),
 [Lesson 12](lessons/lesson-12/README.md),
+[Lesson 13](lessons/lesson-13/README.md),
+[Lesson 14](lessons/lesson-14/README.md),
+[Lesson 15](lessons/lesson-15/README.md),
 [Progress Test 1](tests/test-01/README.md),
 [Progress Test 2](tests/test-02/README.md). Each one has a table of parts in
 study order.
@@ -341,11 +359,16 @@ cd lessons/lesson-03 && python build.py --plan
 cd lessons/lesson-03 && python build.py --build
 ```
 
-Then refresh the app's catalogue from the repository root:
+Then refresh the app's catalogue and its service worker from the repository root:
 
 ```bash
-python make_catalog.py
+python scripts/refresh_app.py
 ```
+
+It runs `make_catalog.py` and `scripts/build-sw.py` in that order and names any
+published lesson whose entry moved, because adding a lesson should move none.
+After a merge, `git add` the resolved files before running it: git lists a
+conflicted file three times, and the worker would list it three times too.
 
 `--build` writes every sheet, every MP3, every game the lesson asks for and that
 folder's `README.md`, then
@@ -372,7 +395,10 @@ quietly comes out short.
 
 On Windows, WeasyPrint also needs the GTK runtime libraries (libgobject, pango),
 which `pip` does not install; `python build.py --check` says so plainly if they
-are missing, and the MP3s build without them.
+are missing, and the MP3s build without them. The sheets also lose their bold
+and italics on Windows unless one font is hidden from the build:
+[the notes for Lesson 13](docs/LESSON-13-NOTES.md#building-on-windows) give the
+setting.
 
 ---
 
