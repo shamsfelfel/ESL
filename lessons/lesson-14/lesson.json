@@ -1,0 +1,1839 @@
+{
+ "lesson": 14,
+ "slug": "lesson-14",
+ "title": "Lesson 14 — The Wall That Became a Road",
+ "level": "B1+ → B2 (fourteenth step)",
+ "topic": "A street mapped before the crusher arrives, and what broken walls can still tell you",
+ "time": "7 sessions, 50–60 minutes each",
+ "skills": "Listening → Reading → Vocabulary → Grammar → The news → Comprehension → Speaking → Writing",
+ "new_in_this_lesson": "deduction about the past with must have, might have and can't have, kept apart from had to and should have; the short form of a relative clause (rubble sorted by hand, the wall facing the road); and must have been said as must've-bin, with might against might have. Part 06 is back, with two United Nations figures for one pile of rubble and the work of finding out why they differ. The passage is 597 words, and the question set is unchanged.",
+ "passage_words": 597,
+ "footer": "Lesson 14 — The Wall That Became a Road",
+ "voices": {
+  "reader": {
+   "voice": "en-GB-RyanNeural",
+   "rate": "-10%",
+   "pitch": "+0Hz"
+  },
+  "narrator": {
+   "voice": "en-GB-SoniaNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  },
+  "slow": {
+   "voice": "en-GB-RyanNeural",
+   "rate": "-25%",
+   "pitch": "+0Hz"
+  }
+ },
+ "vocabulary": [
+  {
+   "word": "rubble",
+   "answer": "RUBBLE",
+   "type": "noun",
+   "meaning": "broken stone, brick and concrete from a building that has come down",
+   "arabic": "أنقاض،\u00a0ركام",
+   "icon": "rubble"
+  },
+  {
+   "word": "debris",
+   "answer": "DEBRIS",
+   "type": "noun",
+   "meaning": "broken pieces of any kind, left after something has been destroyed",
+   "arabic": "حطام"
+  },
+  {
+   "word": "sort",
+   "answer": "SORT",
+   "type": "verb",
+   "meaning": "to put things into groups, each kind with its own kind",
+   "arabic": "يفرز،\u00a0يصنّف"
+  },
+  {
+   "word": "crush",
+   "answer": "CRUSH",
+   "type": "verb",
+   "meaning": "to press something so hard that it breaks into small pieces",
+   "arabic": "يسحق،\u00a0يكسّر",
+   "icon": "hammer"
+  },
+  {
+   "word": "concrete",
+   "answer": "CONCRETE",
+   "type": "noun",
+   "meaning": "a hard building material made from cement, sand, stones and water",
+   "arabic": "خرسانة،\u00a0باطون"
+  },
+  {
+   "word": "steel",
+   "answer": "STEEL",
+   "type": "noun",
+   "meaning": "a strong metal made mostly of iron, often put inside walls to hold them together",
+   "arabic": "فولاذ",
+   "icon": "beam"
+  },
+  {
+   "word": "layer",
+   "answer": "LAYER",
+   "type": "noun",
+   "meaning": "one flat thickness of something, lying over or under another",
+   "arabic": "طبقة",
+   "icon": "layers"
+  },
+  {
+   "word": "survey",
+   "answer": "SURVEY",
+   "type": "noun",
+   "meaning": "a careful look at a place, done to record what is there",
+   "arabic": "مسح ميداني",
+   "icon": "notebook"
+  },
+  {
+   "word": "evidence",
+   "answer": "EVIDENCE",
+   "type": "noun",
+   "meaning": "the things you can see or find that help you decide what is true",
+   "arabic": "دليل،\u00a0أدلّة"
+  },
+  {
+   "word": "remove",
+   "answer": "REMOVE",
+   "type": "verb",
+   "meaning": "to take something away from the place where it is",
+   "arabic": "يزيل"
+  },
+  {
+   "word": "recycle",
+   "answer": "RECYCLE",
+   "type": "verb",
+   "meaning": "to turn something old or broken into material that can be used again",
+   "arabic": "يعيد التدوير",
+   "icon": "recycle"
+  },
+  {
+   "word": "foundation",
+   "answer": "FOUNDATION",
+   "type": "noun",
+   "meaning": "the part of a building that is under the ground and holds up the rest",
+   "arabic": "أساس المبنى",
+   "icon": "houses"
+  },
+  {
+   "word": "crack",
+   "answer": "CRACK",
+   "type": "noun",
+   "meaning": "a thin line in something that has begun to break",
+   "arabic": "شقّ،\u00a0صدع",
+   "icon": "crack"
+  },
+  {
+   "word": "collapse",
+   "answer": "COLLAPSE",
+   "type": "verb",
+   "meaning": "to fall down suddenly, because it can no longer hold itself up",
+   "arabic": "ينهار"
+  }
+ ],
+ "recall": [
+  {
+   "word": "volunteer",
+   "answer": "VOLUNTEER",
+   "meaning": "a person who does a job without being paid, because they want to",
+   "icon": "person"
+  },
+  {
+   "word": "corridor",
+   "answer": "CORRIDOR",
+   "meaning": "a long narrow passage inside a building, with doors along it"
+  },
+  {
+   "word": "loose",
+   "answer": "LOOSE",
+   "meaning": "not fixed firmly in its place, so that it moves or falls out"
+  },
+  {
+   "word": "shelf",
+   "answer": "SHELF",
+   "meaning": "a flat board fixed to a wall, for putting things on"
+  },
+  {
+   "word": "arrange",
+   "answer": "ARRANGE",
+   "meaning": "to put things in order, or to plan how something will happen"
+  }
+ ],
+ "how_to_work": [
+  "Play **01-passage.mp3** and listen twice with no text in front of you. Do not open the PDF yet.",
+  "Then work through the parts in number order. Part 04 is grammar and has no audio. Part 05 needs its audio more than any other part in this lesson, because one very small sound is the difference between *might* and *might have*.",
+  "Part 06 is where the real figures in the passage are traced to the people who gave them. Do 4.3 with a pencil: write your first guess down before you look at the table. The lesson is about rubble, so if the subject is too close this week, do part 10 first and come back to the passage later. Nothing is lost by waiting.",
+  "Open part 12, the answer key, only when parts 01 to 11 are finished. The five games come days later, not the same evening."
+ ],
+ "full_section": {
+  "parts": [
+   "01",
+   "02",
+   "07",
+   "08"
+  ],
+  "gap": 3,
+  "closing": [
+   {
+    "pause": 2
+   },
+   {
+    "say": "This is the end of lesson fourteen.",
+    "voice": "narrator"
+   }
+  ]
+ },
+ "games": [
+  {
+   "number": "14",
+   "slug": "crossword",
+   "title": "Crossword",
+   "style": "crossword",
+   "minutes": 15
+  },
+  {
+   "number": "15",
+   "slug": "word-search",
+   "title": "Word search",
+   "style": "word-search",
+   "minutes": 10
+  },
+  {
+   "number": "16",
+   "slug": "memory",
+   "title": "Memory pairs",
+   "style": "memory",
+   "minutes": 10,
+   "pairs": 10
+  },
+  {
+   "number": "17",
+   "slug": "criss-cross",
+   "title": "Criss-cross, Arabic clues",
+   "style": "criss-cross",
+   "minutes": 15
+  },
+  {
+   "number": "18",
+   "slug": "cryptogram",
+   "title": "Cryptogram",
+   "style": "cryptogram",
+   "minutes": 15,
+   "given": 3
+  }
+ ],
+ "parts": [
+  {
+   "number": "01",
+   "slug": "passage",
+   "title": "Listening and reading: the passage",
+   "minutes": 20,
+   "sheet": true,
+   "audio": true,
+   "print_only": {
+    "markers": [
+     "[A]",
+     "[B]",
+     "[C]",
+     "[D]"
+    ],
+    "note": "The sentence-insertion markers are printed in the passage and are never read aloud."
+   },
+   "markdown": "> **How to do the listening.** The same rule as every lesson so far: the student listens **twice with no text**, then reads.\n> Audio: `01-passage.mp3` first, then the parts in number order. The part to protect this week is `05-must-have-been.mp3`, because *must have been* is three words on paper and hardly two in speech.\n\n### 1.1 Before listening (3 minutes, Arabic is fine here)\n\n1. You walk into an empty room. What could tell you that it was a shop, a kitchen or an office? Think of three things.\n2. One person needs a road today. Another person needs two more days to write everything down before the road is made. Who should wait?\n3. What do people near you make out of something old or broken? Name two things.\n\n### 1.4 Now read the passage\n\n### Passage: *The Wall That Became a Road* (597 words)\n\nThe crusher was coming on Thursday, which gave Hala two days to read a street. She is an engineering student and a volunteer on a survey team, and her job sounds simple. Photograph every pile of rubble, give it a number, and mark it on a map: this one is concrete, that one is mostly tiles.\n\n**[A]** She was not the first to arrive. Before anybody else was allowed in, a mine-action team had checked the street metre by metre and painted a white line along the part that was safe. Hala kept to the path marked by that line. She wore a mask, carried a phone and a notebook, and touched nothing. One wall facing the road was still standing, with a crack running from top to bottom. It could collapse at any time, so she photographed it from the far end of the street.\n\n**[B]** By noon she had stopped counting the piles and started reading them. Pile four was a wall lying flat, a layer of thick bricks, black on one side only, and beside it lay a wooden shovel with a handle longer than Hala. Nobody bakes for one family with that. It must have been a bakery. Pile nine was harder. The list she had been given said *school*, but she could still see the lines of the foundation, and between the two longest ran a corridor less than a metre wide. A school corridor has to hold a whole class at once. It can't have been a school. Somebody might have copied the wrong line.\n\nWhat was it, then? Loose in the dust lay a long shelf and dozens of small drawers, each with a number painted by hand. It might have been a pharmacy. It might have been a shop selling screws. Hala wrote both in her notebook and left the box on the form empty, because *might* is not an answer. Then an old man walking past stopped at the white line and said one word. \"Buttons.\" He had bought six there for his wedding suit. The owner had arranged them by colour.\n\n**[C]** On Thursday the crusher came, and it was hard not to like it. It takes only rubble sorted by hand, so workers in gloves pulled out the steel first. Then the machine crushed the bakery wall into pieces the size of an olive, and by evening they lay flat across a lane that had been a lake since the last rain. In the first half of December alone, the UN Development Programme used more than 14,000 tonnes of recycled debris for winter work in Gaza. In September it had announced the first million tonnes removed, out of an estimated 61 million. That is less than two per cent.\n\n**[D]** But rubble is also evidence, and a crusher keeps no notes. A wall can say what a building was and what happened to it. This street did not simply collapse. Israeli attacks destroyed it, and the form has a line for that too. Once the wall is crushed, nobody can ask it anything. So the order matters: check, map, sort, crush. Some neighbours asked why a cold, wet street should wait for photographs. It is a fair question, and the answer was that it had not waited. For those two days the crusher was busy somewhere else.\n\nThe lane is dry now. People cross it with bread and shopping and do not look down, which is what a road is for. Under their feet is a layer of small broken stones, and nothing about them says *bakery*. Hala's map does.\n\n### 1.5 Read aloud\n\nRead the passage aloud **once** and record it. Then find the three sentences that say how sure Hala is: *It must have been a bakery*, *It can't have been a school* and *It might have been a pharmacy*. Say each one again. Put the weight on the first word of the guess (*must*, *can't*, *might*) and on the last word, and let *have been* go by quickly. Last, read *One wall facing the road was still standing* with no stop until after *road*.\n",
+   "segments": [
+    {
+     "say": "Lesson fourteen. The Wall That Became a Road. Listening practice.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "You will hear about a student who has two days to map a street before a crusher arrives. Listen for what each building was, and for how sure she is. You will hear it two times. Do not read the text. Listen only.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Now listen.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "The crusher was coming on Thursday, which gave Hala two days to read a street. She is an engineering student and a volunteer on a survey team, and her job sounds simple. Photograph every pile of rubble, give it a number, and mark it on a map: this one is concrete, that one is mostly tiles.\n\nShe was not the first to arrive. Before anybody else was allowed in, a mine-action team had checked the street metre by metre and painted a white line along the part that was safe. Hala kept to the path marked by that line. She wore a mask, carried a phone and a notebook, and touched nothing. One wall facing the road was still standing, with a crack running from top to bottom. It could collapse at any time, so she photographed it from the far end of the street.\n\nBy noon she had stopped counting the piles and started reading them. Pile four was a wall lying flat, a layer of thick bricks, black on one side only, and beside it lay a wooden shovel with a handle longer than Hala. Nobody bakes for one family with that. It must have been a bakery. Pile nine was harder. The list she had been given said school, but she could still see the lines of the foundation, and between the two longest ran a corridor less than a metre wide. A school corridor has to hold a whole class at once. It can't have been a school. Somebody might have copied the wrong line.\n\nWhat was it, then? Loose in the dust lay a long shelf and dozens of small drawers, each with a number painted by hand. It might have been a pharmacy. It might have been a shop selling screws. Hala wrote both in her notebook and left the box on the form empty, because might is not an answer. Then an old man walking past stopped at the white line and said one word. \"Buttons.\" He had bought six there for his wedding suit. The owner had arranged them by colour.\n\nOn Thursday the crusher came, and it was hard not to like it. It takes only rubble sorted by hand, so workers in gloves pulled out the steel first. Then the machine crushed the bakery wall into pieces the size of an olive, and by evening they lay flat across a lane that had been a lake since the last rain. In the first half of December alone, the UN Development Programme used more than 14,000 tonnes of recycled debris for winter work in Gaza. In September it had announced the first million tonnes removed, out of an estimated 61 million. That is less than two per cent.\n\nBut rubble is also evidence, and a crusher keeps no notes. A wall can say what a building was and what happened to it. This street did not simply collapse. Israeli attacks destroyed it, and the form has a line for that too. Once the wall is crushed, nobody can ask it anything. So the order matters: check, map, sort, crush. Some neighbours asked why a cold, wet street should wait for photographs. It is a fair question, and the answer was that it had not waited. For those two days the crusher was busy somewhere else.\n\nThe lane is dry now. People cross it with bread and shopping and do not look down, which is what a road is for. Under their feet is a layer of small broken stones, and nothing about them says bakery. Hala's map does.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "Now listen again.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "The crusher was coming on Thursday, which gave Hala two days to read a street. She is an engineering student and a volunteer on a survey team, and her job sounds simple. Photograph every pile of rubble, give it a number, and mark it on a map: this one is concrete, that one is mostly tiles.\n\nShe was not the first to arrive. Before anybody else was allowed in, a mine-action team had checked the street metre by metre and painted a white line along the part that was safe. Hala kept to the path marked by that line. She wore a mask, carried a phone and a notebook, and touched nothing. One wall facing the road was still standing, with a crack running from top to bottom. It could collapse at any time, so she photographed it from the far end of the street.\n\nBy noon she had stopped counting the piles and started reading them. Pile four was a wall lying flat, a layer of thick bricks, black on one side only, and beside it lay a wooden shovel with a handle longer than Hala. Nobody bakes for one family with that. It must have been a bakery. Pile nine was harder. The list she had been given said school, but she could still see the lines of the foundation, and between the two longest ran a corridor less than a metre wide. A school corridor has to hold a whole class at once. It can't have been a school. Somebody might have copied the wrong line.\n\nWhat was it, then? Loose in the dust lay a long shelf and dozens of small drawers, each with a number painted by hand. It might have been a pharmacy. It might have been a shop selling screws. Hala wrote both in her notebook and left the box on the form empty, because might is not an answer. Then an old man walking past stopped at the white line and said one word. \"Buttons.\" He had bought six there for his wedding suit. The owner had arranged them by colour.\n\nOn Thursday the crusher came, and it was hard not to like it. It takes only rubble sorted by hand, so workers in gloves pulled out the steel first. Then the machine crushed the bakery wall into pieces the size of an olive, and by evening they lay flat across a lane that had been a lake since the last rain. In the first half of December alone, the UN Development Programme used more than 14,000 tonnes of recycled debris for winter work in Gaza. In September it had announced the first million tonnes removed, out of an estimated 61 million. That is less than two per cent.\n\nBut rubble is also evidence, and a crusher keeps no notes. A wall can say what a building was and what happened to it. This street did not simply collapse. Israeli attacks destroyed it, and the form has a line for that too. Once the wall is crushed, nobody can ask it anything. So the order matters: check, map, sort, crush. Some neighbours asked why a cold, wet street should wait for photographs. It is a fair question, and the answer was that it had not waited. For those two days the crusher was busy somewhere else.\n\nThe lane is dry now. People cross it with bread and shopping and do not look down, which is what a road is for. Under their feet is a layer of small broken stones, and nothing about them says bakery. Hala's map does.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "This is the end of the passage.",
+     "voice": "narrator"
+    }
+   ]
+  },
+  {
+   "number": "02",
+   "slug": "listening-questions",
+   "title": "Listening questions",
+   "minutes": 10,
+   "sheet": true,
+   "audio": true,
+   "markdown": "### 1.2 Listening — first time (no text)\n\n- **L1.** What did Hala have to do before Thursday, and why was Thursday the last day?\n- **L2.** Who went into the street before her, and what did they leave there for her?\n- **L3.** What does she decide that pile four was, and which things told her?\n- **L4.** Who knew what pile nine was, and how did he know?\n\n### 1.3 Listening — second time (no text)\n\nWrite **the three sentences with *have been*** that say how sure Hala is about a building. Then write **the two numbers of tonnes that are in millions**, and say in one line what each one counts. Then **one word** you heard but did not understand.\n",
+   "segments": [
+    {
+     "say": "Now answer the listening questions. Write a short answer for each one.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Question one. What did Hala have to do before Thursday, and why was Thursday the last day?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 10
+    },
+    {
+     "say": "Question two. Who went into the street before her, and what did they leave there for her?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 10
+    },
+    {
+     "say": "Question three. What does she decide that pile four was, and which things told her?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 10
+    },
+    {
+     "say": "Question four. Who knew what pile nine was, and how did he know?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 10
+    },
+    {
+     "say": "Now listen to the passage once more, and write the three sentences with have been that say how sure Hala is about a building.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "This is the end of the listening questions.",
+     "voice": "narrator"
+    }
+   ]
+  },
+  {
+   "number": "03",
+   "slug": "vocabulary",
+   "title": "Vocabulary, and five words from Lesson 12",
+   "minutes": 35,
+   "sheet": true,
+   "audio": true,
+   "markdown": "### 2.1 Key words\n\n| # | Word | Type | Simple meaning | Arabic | Example |\n|---|---|---|---|---|---|\n| 1 | rubble | noun | broken stone, brick and concrete from a building that has come down | أنقاض،\u00a0ركام | She photographed every pile of **rubble** and gave it a number. |\n| 2 | debris | noun | broken pieces of any kind, left after something has been destroyed | حطام | More than 14,000 tonnes of recycled **debris** were used for winter work. |\n| 3 | sort | verb | to put things into groups, each kind with its own kind | يفرز،\u00a0يصنّف | The machine takes only rubble **sorted** by hand. |\n| 4 | crush | verb | to press something so hard that it breaks into small pieces | يسحق،\u00a0يكسّر | The machine **crushed** the bakery wall into pieces the size of an olive. |\n| 5 | concrete | noun | a hard building material made from cement, sand, stones and water | خرسانة،\u00a0باطون | This pile is **concrete**, and that one is mostly tiles. |\n| 6 | steel | noun | a strong metal made mostly of iron, often put inside walls to hold them together | فولاذ | Workers in gloves pulled out the **steel** first. |\n| 7 | layer | noun | one flat thickness of something, lying over or under another | طبقة | Under their feet is a **layer** of small broken stones. |\n| 8 | survey | noun | a careful look at a place, done to record what is there | مسح ميداني | She is a volunteer on a **survey** team. |\n| 9 | evidence | noun | the things you can see or find that help you decide what is true | دليل،\u00a0أدلّة | Rubble is also **evidence**, and a crusher keeps no notes. |\n| 10 | remove | verb | to take something away from the place where it is | يزيل | In September the agency announced the first million tonnes **removed**. |\n| 11 | recycle | verb | to turn something old or broken into material that can be used again | يعيد التدوير | The debris was **recycled** and laid on the road. |\n| 12 | foundation | noun | the part of a building that is under the ground and holds up the rest | أساس المبنى | She could still see the **foundation** of the building. |\n| 13 | crack | noun | a thin line in something that has begun to break | شقّ،\u00a0صدع | The wall had a **crack** running from top to bottom. |\n| 14 | collapse | verb | to fall down suddenly, because it can no longer hold itself up | ينهار | The wall could **collapse** at any time. |\n\n**Careful: three of these words have no plural.** *Rubble*, *debris* and *evidence* cannot be counted. Never write *rubbles*, *a debris* or *evidences*. Say **a pile of** rubble, **a piece of** debris, **two pieces of** evidence. The *s* at the end of *debris* is silent: <span class=\"ipa\">/ˈdebriː/</span>.\n\n*Rubble* is the broken stone, brick and concrete of a building. *Debris* is wider: wood, glass, cloth and metal are debris, and so is rubble. The reports in part 06 use both words for the same thing.\n\n### 2.2 Synonyms and opposites\n\n| Word | Synonym | Opposite |\n|---|---|---|\n| sort | separate, put into groups | mix up |\n| crush | break into small pieces | leave whole |\n| remove | take away, clear | leave in place |\n| recycle | use again in a new form | throw away |\n| collapse | fall down, give way | stay standing |\n| evidence | proof, signs | a guess |\n| foundation | base | roof |\n| survey | inspection, careful study | a quick look |\n\n### 2.3 Expressions to learn\n\n| Expression | What it really means |\n|---|---|\n| **metre by metre** | slowly, one small part after another |\n| **keep to the path** | stay on it, and do not step off it |\n| **at any time** | nobody knows when, and it could be now |\n| **hard not to like** | so useful or so pleasant that you like it even if you did not plan to |\n| **keep notes** | write things down as you go |\n| **a fair question** | a question that deserves an answer |\n| **out of** | a part of a whole: *one million **out of** sixty-one million* |\n\n### 2.4 Vocabulary practice\n\n**A. Write the opposite:**\n\n1. collapse → \\_\\_\\_\\_\\_\\_\\_\\_\n2. remove → \\_\\_\\_\\_\\_\\_\\_\\_\n3. sort → \\_\\_\\_\\_\\_\\_\\_\\_\n4. recycle → \\_\\_\\_\\_\\_\\_\\_\\_\n5. evidence → \\_\\_\\_\\_\\_\\_\\_\\_\n\n**B. Which word is different? Say why:**\n\n1. concrete — steel — tiles — survey\n2. crush — collapse — crack — arrange\n3. corridor — foundation — shelf — volunteer\n\n**C. Say it in your own words:**\n\n1. What is the difference between **rubble** and **debris**?\n2. What is **evidence**? Name one piece of evidence that somebody was in your kitchen this morning.\n3. A **shelf** in a shop is **loose**. What might happen, and what should somebody do about it?\n\nThe audio ends with five words from Lesson 12: *volunteer*, *corridor*, *loose*, *shelf* and *arrange*. All five are in the passage, and you will need each of them again in the exercises.\n",
+   "segments": [
+    {
+     "say": "Vocabulary practice. You will hear a word, then its meaning, then an example sentence. Repeat the word in the silence.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 1.",
+     "voice": "narrator"
+    },
+    {
+     "say": "rubble",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "rubble. broken stone, brick and concrete from a building that has come down.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "She photographed every pile of rubble and gave it a number.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 2.",
+     "voice": "narrator"
+    },
+    {
+     "say": "debris",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "debris. broken pieces of any kind, left after something has been destroyed.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "More than 14,000 tonnes of recycled debris were used for winter work.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 3.",
+     "voice": "narrator"
+    },
+    {
+     "say": "sort",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "sort. to put things into groups, each kind with its own kind.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "The machine takes only rubble sorted by hand.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 4.",
+     "voice": "narrator"
+    },
+    {
+     "say": "crush",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "crush. to press something so hard that it breaks into small pieces.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "The machine crushed the bakery wall into pieces the size of an olive.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 5.",
+     "voice": "narrator"
+    },
+    {
+     "say": "concrete",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "concrete. a hard building material made from cement, sand, stones and water.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "This pile is concrete, and that one is mostly tiles.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 6.",
+     "voice": "narrator"
+    },
+    {
+     "say": "steel",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "steel. a strong metal made mostly of iron, often put inside walls to hold them together.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Workers in gloves pulled out the steel first.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 7.",
+     "voice": "narrator"
+    },
+    {
+     "say": "layer",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "layer. one flat thickness of something, lying over or under another.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Under their feet is a layer of small broken stones.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 8.",
+     "voice": "narrator"
+    },
+    {
+     "say": "survey",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "survey. a careful look at a place, done to record what is there.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "She is a volunteer on a survey team.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 9.",
+     "voice": "narrator"
+    },
+    {
+     "say": "evidence",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "evidence. the things you can see or find that help you decide what is true.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Rubble is also evidence, and a crusher keeps no notes.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 10.",
+     "voice": "narrator"
+    },
+    {
+     "say": "remove",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "remove. to take something away from the place where it is.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "In September the agency announced the first million tonnes removed.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 11.",
+     "voice": "narrator"
+    },
+    {
+     "say": "recycle",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "recycle. to turn something old or broken into material that can be used again.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "The debris was recycled and laid on the road.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 12.",
+     "voice": "narrator"
+    },
+    {
+     "say": "foundation",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "foundation. the part of a building that is under the ground and holds up the rest.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "She could still see the foundation of the building.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 13.",
+     "voice": "narrator"
+    },
+    {
+     "say": "crack",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "crack. a thin line in something that has begun to break.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "The wall had a crack running from top to bottom.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 14.",
+     "voice": "narrator"
+    },
+    {
+     "say": "collapse",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "collapse. to fall down suddenly, because it can no longer hold itself up.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "The wall could collapse at any time.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Now five words from Lesson 12. All five are in this passage. Say each one in the silence, and then its meaning.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 1.",
+     "voice": "narrator"
+    },
+    {
+     "say": "volunteer",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "volunteer. a person who does a job without being paid, because they want to.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 2.",
+     "voice": "narrator"
+    },
+    {
+     "say": "corridor",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "corridor. a long narrow passage inside a building, with doors along it.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 3.",
+     "voice": "narrator"
+    },
+    {
+     "say": "loose",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "loose. not fixed firmly in its place, so that it moves or falls out.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 4.",
+     "voice": "narrator"
+    },
+    {
+     "say": "shelf",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "shelf. a flat board fixed to a wall, for putting things on.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Word 5.",
+     "voice": "narrator"
+    },
+    {
+     "say": "arrange",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "arrange. to put things in order, or to plan how something will happen.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "This is the end of the vocabulary.",
+     "voice": "narrator"
+    }
+   ]
+  },
+  {
+   "number": "04",
+   "slug": "grammar-deduction",
+   "title": "Grammar: must have, might have, can't have, and the short clause",
+   "minutes": 50,
+   "sheet": true,
+   "audio": false,
+   "markdown": "### Come back to: relative clauses, and the short form\n\nLesson 12 taught *who*, *which* and *that*. Two lines to remind you:\n\n| Example | The rule |\n|---|---|\n| the woman **who** keeps the list | *who* is the subject, so you cannot simply drop it |\n| the map **(that)** she drew | *she* is the subject, so *that* can go |\n\n**New this time: the short form.** When *who*, *which* or *that* is the subject, there is another way to make the clause shorter. Take out the pronoun **and** the *be* after it, and keep only the participle.\n\n| Long form | Short form | Why this participle? |\n|---|---|---|\n| the wall **that was facing** the road | the wall **facing** the road | the wall does it → *-ing* |\n| an old man **who was walking** past | an old man **walking** past | the man does it → *-ing* |\n| a shop **that sold** screws | a shop **selling** screws | the shop does it → *-ing*, even though there was no *be* to take out |\n| the path **that was marked** by the line | the path **marked** by the line | somebody did it to the path → past participle |\n| rubble **that has been sorted** by hand | rubble **sorted** by hand | somebody did it to the rubble → past participle |\n\nAsk one question: **does the noun do it, or does somebody do it to the noun?** If the noun does it, use *-ing*. If somebody does it to the noun, use the past participle. That second one is Lesson 9's passive with the *be* taken out.\n\n**Two warnings.**\n\n- **The short form is not a sentence.** *The wall facing the road* is only a long name for a wall. It still needs its verb: *The wall facing the road **was still standing**.*\n- **A past participle can look like a past tense.** In *a number painted by hand*, the number did not paint anything. Somebody painted it.\n\n**Quick practice.** *-ing* or past participle?\n\n1. The bricks \\_\\_\\_\\_\\_\\_\\_\\_ (burn) black on one side came from the oven.\n2. The team \\_\\_\\_\\_\\_\\_\\_\\_ (check) the street started at six.\n3. The debris \\_\\_\\_\\_\\_\\_\\_\\_ (crush) on Thursday is a road now.\n4. The man \\_\\_\\_\\_\\_\\_\\_\\_ (stand) at the white line remembered the shop.\n\n---\n\n### 3.1 How sure are you about the past?\n\nHala was not there. She saw the bricks, and she never saw the bakery. When you did not see something happen but you have **evidence**, English gives you three forms:\n\n| How sure? | Form | From the passage |\n|---|---|---|\n| almost certain that it was so | ***must have*** + participle | It **must have been** a bakery. |\n| possible, and you cannot choose | ***might have*** + participle | It **might have been** a pharmacy. |\n| almost certain that it was not so | ***can't have*** + participle | It **can't have been** a school. |\n\n*Could have* and *may have* can do the same work as *might have*. *Couldn't have* can do the same work as *can't have*.\n\n**None of the three is for something you know.** If you saw it, say *was*. The old man at the white line does not say *it must have been a button shop*. He bought six buttons there. For him it **was** a button shop.\n\nArabic does this with separate words: *لا بدّ أنّه كان*, *ربّما كان*, *لا يمكن أن يكون قد كان*. In English the whole job is done by one small verb in front of *have*.\n\n### 3.2 The form never changes\n\n**modal + *have* + past participle.** The person does not matter and neither does the number:\n\n| ✗ | ✓ |\n|---|---|\n| She must **has** seen it. | She must **have** seen it. |\n| It must **had** been a bakery. | It must **have** been a bakery. |\n| It can't have **be** a school. | It can't have **been** a school. |\n| They might have **took** the door. | They might have **taken** the door. |\n\nIt works with every verb, not only with *be*: *somebody might have **copied** the wrong line*; *she must have **walked** the whole street*; *he can't have **forgotten** the shop*.\n\n### 3.3 Evidence first, then the conclusion\n\nA deduction has two halves. Give the evidence, write *so*, and give the conclusion:\n\n| Evidence | Conclusion |\n|---|---|\n| The bricks are black on one side only, | **so** there **must have been** an oven here. |\n| The corridor is less than a metre wide, | **so** this **can't have been** a school. |\n| There are dozens of small drawers, | **so** it **might have been** a pharmacy, or it **might have been** a shop selling screws. |\n\nIf you cannot write the left-hand side, you have no deduction yet. You have a feeling, and *might* is the strongest word you are allowed.\n\n### 3.4 The opposite of *must have* is *can't have*\n\n| ✗ | ✓ |\n|---|---|\n| It **mustn't have been** a school. The corridor is too narrow. | It **can't have been** a school. The corridor is too narrow. |\n\n*Mustn't* is Lesson 9's word, and it means that something is forbidden: *you mustn't cross the white line*. It is not used for working things out. (Some American speakers say *must not have been* in full. *Can't have been* is understood everywhere, so use that.)\n\n### 3.5 The trap: four sentences that look the same\n\nYou have now met four forms made with a modal and the past. Only one of them is a deduction.\n\n| Sentence | What it says | Lesson |\n|---|---|---|\n| She **must have worn** a mask. | I did not see her, but the evidence says that she did. | 14 |\n| She **had to wear** a mask. | It was the rule, and she followed it. | 7: this is the past of *must* when *must* is a rule |\n| She **should have worn** a mask. | It was the right thing to do, and she did not do it. | 9 |\n| She **would have worn** a mask. | She did not wear one, but in a different past she did: *if she had found one*. | 10 |\n\nTwo of them say that there was no mask, and one of them says that there was. The first is the only one that is about **you** and how sure you are.\n\n### 3.6 With the passive: *must have been* + participle\n\nWhen the thing you are working out was **done to** something, Lesson 9's passive comes in, and *been* is already there waiting for it:\n\n| Active | Passive |\n|---|---|\n| Somebody **must have painted** the numbers by hand. | The numbers **must have been painted** by hand. |\n| Somebody **might have copied** the wrong line. | The wrong line **might have been copied**. |\n\nSo *must have been* can be followed by a noun (*must have been* **a bakery**) or by a participle (*must have been* **painted**).\n\n### 3.7 True now, or true then?\n\n| True now | True then |\n|---|---|\n| This **must be** the oven door. *(I am looking at it.)* | This **must have been** the oven. *(It is only bricks now.)* |\n| That **can't be** the right list. | That **can't have been** a school. |\n\nYou are always guessing **now**. The question is when the thing was true.\n\n### 3.8 Grammar practice\n\n**A. *must have*, *might have* or *can't have*? Use the verb in brackets.**\n\n1. The bricks are burned on one side only. There \\_\\_\\_\\_\\_\\_\\_\\_ (be) an oven here.\n2. The drawers have numbers and no names. They \\_\\_\\_\\_\\_\\_\\_\\_ (hold) medicine, or they \\_\\_\\_\\_\\_\\_\\_\\_ (hold) screws.\n3. The corridor is eighty centimetres wide. A whole class \\_\\_\\_\\_\\_\\_\\_\\_ (use) it at once.\n4. Every one of the volunteer's photographs is dated Tuesday. She \\_\\_\\_\\_\\_\\_\\_\\_ (take) them on Thursday.\n5. All the numbers on the shelf are in the same handwriting. One person \\_\\_\\_\\_\\_\\_\\_\\_ (paint) them.\n\n**B. Say the same thing with a modal.**\n\n1. I am almost certain that the wall collapsed in the night. → \\_\\_\\_\\_\\_\\_\\_\\_\n2. Perhaps somebody removed the door. → \\_\\_\\_\\_\\_\\_\\_\\_\n3. It is not possible that the crusher came on Tuesday. → \\_\\_\\_\\_\\_\\_\\_\\_\n4. I am almost certain that this pile was sorted by hand. → \\_\\_\\_\\_\\_\\_\\_\\_\n\n**C. *must have*, *had to* or *should have*?**\n\n1. The rule was clear: everybody \\_\\_\\_\\_\\_\\_\\_\\_ (stay) behind the white line.\n2. There is no dust on this step. Somebody \\_\\_\\_\\_\\_\\_\\_\\_ (sweep) it this morning.\n3. They crushed pile six before anybody mapped it. They \\_\\_\\_\\_\\_\\_\\_\\_ (map) it first.\n4. The lane was under water, so we \\_\\_\\_\\_\\_\\_\\_\\_ (walk) round by the school.\n\n**D. Make the clause short.**\n\n1. a crack that runs from top to bottom → \\_\\_\\_\\_\\_\\_\\_\\_\n2. buttons that were arranged by colour → \\_\\_\\_\\_\\_\\_\\_\\_\n3. a volunteer who was carrying a notebook → \\_\\_\\_\\_\\_\\_\\_\\_\n4. loose bricks that were lying in the corridor → \\_\\_\\_\\_\\_\\_\\_\\_\n5. the debris that was recycled in December → \\_\\_\\_\\_\\_\\_\\_\\_\n\n**E. Find the mistake and correct it.**\n\n1. It must had been a bakery.\n2. It mustn't have been a school, because the corridor is too narrow.\n3. The path marking by the white line was safe.\n4. The wall faced the road was still standing.\n5. I bought bread there every Friday for ten years. It must have been a bakery.\n\n**F. Your turn. One conclusion for each, with *so*:** one *must have*, one *might have*, one *can't have*.\n\n1. a room with three mirrors, three high chairs and a broom in the corner\n2. a yard with forty bicycle wheels in it and not one bicycle\n3. a shelf covered in dust, except for one clean square in the middle\n"
+  },
+  {
+   "number": "05",
+   "slug": "must-have-been",
+   "title": "Pronunciation: must've been, might've been, can't have been",
+   "minutes": 20,
+   "sheet": true,
+   "audio": true,
+   "markdown": "### 3.9 *must've been*, *might've been*, *can't have been* (listen to `05-must-have-been.mp3`)\n\nIn Lesson 10 you met *would have* said as *would've*, and often as *woulda*. The same thing happens here, with three more modals. *Have* loses its *h* and its vowel, and what is left leans on the word before it.\n\n**1. *must have been* is *must've-bin*.**\n\n| Written | Said slowly | Said normally |\n|---|---|---|\n| It must have been a bakery. | <span class=\"ipa\">/ɪt mʌst hæv biːn ə ˈbeɪkəri/</span> | <span class=\"ipa\">/ɪt ˈmʌstəv bɪn ə ˈbeɪkəri/</span> |\n| Somebody must have painted them. | <span class=\"ipa\">/ˈsʌmbədi mʌst hæv ˈpeɪntɪd ðəm/</span> | <span class=\"ipa\">/ˈsʌmbədi ˈmʌstəv ˈpeɪntɪd ðəm/</span> |\n\nIn fast speech even the <span class=\"ipa\">/v/</span> can go: <span class=\"ipa\">/ˈmʌstə bɪn/</span>, *musta-bin*. *Been* is the short one from Lessons 5, 9 and 12.\n\n**Write *must have* or *must've*. Never write *must of*.** It sounds the same, and it is always wrong.\n\n**2. *might have* against *might*.** One tiny sound is the difference between now and then.\n\n| Now, or in the future | Then |\n|---|---|\n| It might be a pharmacy. <span class=\"ipa\">/ɪt ˈmaɪt bi/</span> | It might have been a pharmacy. <span class=\"ipa\">/ɪt ˈmaɪtəv bɪn/</span> |\n| They might move the shelf. <span class=\"ipa\">/ðeɪ ˈmaɪt ˈmuːv/</span> | They might have moved the shelf. <span class=\"ipa\">/ðeɪ ˈmaɪtəv ˈmuːvd/</span> |\n\nListen for the <span class=\"ipa\">/əv/</span> straight after *might*. If you hear it, the sentence is about the past.\n\n**3. *can't have* is *can't've*.**\n\n| Written | What you hear |\n|---|---|\n| It can't have been a school. | <span class=\"ipa\">/ɪt ˈkɑːntəv bɪn ə ˈskuːl/</span> |\n| She can't have seen it. | <span class=\"ipa\">/ʃi ˈkɑːntəv ˈsiːn ɪt/</span> |\n\nYou will hear *can't've* all the time and almost never see it written. Write *can't have*.\n\n**4. Where the weight goes.** The first word says how sure you are, and the last word is your answer. Both are strong, and everything between them is weak:\n\n| Written | Stress in capitals |\n|---|---|\n| It must have been a bakery. | it-MUST've-bin-a-BAkery |\n| It might have been a pharmacy. | it-MIGHT've-bin-a-PHARmacy |\n| It can't have been a school. | it-CAN'T've-bin-a-SCHOOL |\n\nThe audio says each line slowly, then at normal speed. Two tests follow: **did you hear *might* or *might have*?** Then: **is the speaker almost certain that it was, almost certain that it was not, or not sure?**\n",
+   "segments": [
+    {
+     "say": "Pronunciation. Must've been, might've been, and can't have been.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "First, must have been. In normal speech, have loses its h and becomes a very small sound on the end of must. Listen to it slowly, and then at normal speed. Then repeat it.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Slowly.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.5
+    },
+    {
+     "say": "It must have been a bakery.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Normal speed.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.5
+    },
+    {
+     "say": "It must've been a bakery.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "It must've been a bakery.",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "Slowly.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.5
+    },
+    {
+     "say": "Somebody must have painted them by hand.",
+     "voice": "reader"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Normal speed.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.5
+    },
+    {
+     "say": "Somebody must've painted them by hand.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Somebody must've painted them by hand.",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "Now might have, against might. One small sound, straight after might, is the difference between now and then. Listen to each pair.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "It might be a pharmacy.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "It might've been a pharmacy.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "It might be a pharmacy.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "It might've been a pharmacy.",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "They might move the shelf.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "They might've moved the shelf.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "They might move the shelf.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "They might've moved the shelf.",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "Now can't have been. Can't is strong, because it tells the listener how sure you are. Have been is weak and quick.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "It can't have been a school.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "It can't have been a school.",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "She can't have seen it.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "She can't have seen it.",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "Now listen for the two strong words in each sentence.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "It must've been a bakery.",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "It might've been a pharmacy.",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "It can't have been a school.",
+     "voice": "reader"
+    },
+    {
+     "pause": 3
+    },
+    {
+     "say": "Now the first test. Did you hear might, or might have? Say might, or might have. Then you will hear the answer.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Sentence 1.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.4
+    },
+    {
+     "say": "It might be a pharmacy.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "Might.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Sentence 2.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.4
+    },
+    {
+     "say": "It might've been a shop.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "Might have.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Sentence 3.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.4
+    },
+    {
+     "say": "She might've seen the crack.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "Might have.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Sentence 4.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.4
+    },
+    {
+     "say": "She might see the crack.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "Might.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Sentence 5.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.4
+    },
+    {
+     "say": "They might've moved the shelf.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "Might have.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Sentence 6.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.4
+    },
+    {
+     "say": "They might move the shelf.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "Might.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "The second test. How sure is the speaker? Say almost certain yes, almost certain no, or not sure.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Sentence 7.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.4
+    },
+    {
+     "say": "It must've been a shop.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "The speaker is almost certain that it was.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Sentence 8.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.4
+    },
+    {
+     "say": "It can't have been a shop.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "The speaker is almost certain that it was not.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Sentence 9.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 0.4
+    },
+    {
+     "say": "It might've been a shop.",
+     "voice": "reader"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "The speaker is not sure.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "This is the end of the pronunciation practice.",
+     "voice": "narrator"
+    }
+   ]
+  },
+  {
+   "number": "06",
+   "slug": "reading-the-news",
+   "title": "The news behind this passage",
+   "minutes": 35,
+   "sheet": true,
+   "audio": false,
+   "markdown": "### 4.1 Where the figures come from\n\n> **Read this before the table.** Hala is not a real person. The street, the bakery and the button shop are invented too, as the people and places in these passages always are. The figures are not invented. Each one was read again, on the page named beside it, on **24 December 2026**.\n\n| The figure | Who gave it | Where and when | How sure is it |\n|---|---|---|---|\n| about **61 million tonnes** of rubble in Gaza | the UN Development Programme's representative, talking to a British newspaper | repeated by Arab News, 7 Oct 2026 | an estimate made from satellite pictures. Nobody has weighed it, and Arab News says that it could not check it |\n| nearly **57 million tonnes** of rubble in Gaza | UN News, the UN's own news service | 14 May 2026 | an estimate as well. The page does not say how it was made |\n| **one million tonnes** removed | the UN Development Programme in Palestine | its own post on X, 23 Sep 2026 | the agency's figure for work it helps to run. It is a very round number, so somebody has rounded it |\n| about **907,000 tonnes** removed (1.5%), and about a third of that recycled | Arab News, which does not say who counted | 7 Oct 2026 | a number with no name beside it. See 4.4 |\n| **7 to 14 years** to finish the work | a UN estimate, as Arab News reports it | 7 Oct 2026 | a forecast, and it depends on something. See 4.5 |\n| more than **14,000 tonnes** of recycled debris used for winter work, 2 to 15 December | the UN Development Programme, which runs the crushing sites | the UN humanitarian office's report of 17 Dec 2026 | an agency reporting two weeks of its own work. It is the firmest figure here, although nobody outside has checked it |\n\nThe passage uses three of these: 61 million, one million and 14,000. The other three are in the table because they do not quite agree with the first three, and that is where the reading starts.\n\nOne question before you go on. *About a third of it has been recycled.* A third **of what**? Not of 61 million. It is a third of 907,000, which is about 300,000 tonnes, or half of one per cent of all the rubble.\n\n### 4.2 Three pages to open\n\n| Page | Date | What to look for |\n|---|---|---|\n| [RTÉ, the Irish broadcaster, with a report from Reuters](https://www.rte.ie/news/2026/0427/1570424-gaza-rubble/) | 27 Apr 2026 | roads repaired with crushed rubble, and a named UN official for the main figures. It also says that a site must be checked before anything is removed |\n| [A United Nations page about a debris report](https://www.un.org/unispal/document/gaza-debris-management-undp-pap-19dec25/) | 19 Dec 2025 | half a page long: one total, and the three groups that rubble is sorted into |\n| [The script of a short United Nations film](https://media.un.org/unifeed/en/asset/d347/d3475718) | 21 Oct 2025 | **two different totals on one page**. Find both |\n\nThe other reports in the table are named and not linked. They are long, and they are also about much harder things than this lesson is. You do not need them. Everything this lesson uses from them is in the table.\n\n### 4.3 Two figures for one pile\n\nIn May, UN News wrote *nearly 57 million tonnes*. In October, five months later, a UN representative said *61 million*. It is the same rubble and the same United Nations. Why are there two figures?\n\n**Step 1. Write down your first guess** before you read any further: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n**Step 2. Put the UN's figures in order of date.** The three pages in 4.2 give you the missing ones. (With no connection, copy them from part 12, under 4.3, and carry on.)\n\n| Date | Total, in millions of tonnes | Where |\n|---|---|---|\n| Oct 2025 | \\_\\_\\_\\_\\_\\_\\_\\_ (spoken) and \\_\\_\\_\\_\\_\\_\\_\\_ (from satellite pictures) | the film script |\n| Dec 2025 | \\_\\_\\_\\_\\_\\_\\_\\_ | the debris report |\n| Apr 2026 | \\_\\_\\_\\_\\_\\_\\_\\_ | RTÉ |\n| May 2026 | nearly 57 | UN News |\n| Oct 2026 | about 61 | Arab News |\n\n**Step 3. Test your first guess against the table.** Write three sentences, and use part 04's grammar in all of them:\n\n1. The pile **can't have** \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n2. The UN **must have** \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n3. The two figures **might have** \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n### 4.4 A number with a secret\n\nOn 23 September, the UN Development Programme gave **one million tonnes** as the amount removed. Two weeks later, Arab News gave **907,000 tonnes**. Nobody had put any rubble back. So what happened?\n\nHere is your evidence. A **tonne** is 1,000 kilograms. An American **ton** is a different unit, and it is smaller: 907 kilograms.\n\n1. Turn one million American tons into tonnes. What number do you get?\n2. Write your conclusion in one sentence with *must have*.\n3. What would you have to see before you could change *must have* to a plain past tense?\n\n### 4.5 A number that depends on something\n\nArab News writes that, at the present rate, the work could take between seven and fourteen years. Do the sum. In July, the UN's humanitarian office gave nearly **630,000 tonnes** as the amount removed. In September, the figure was **one million**.\n\n1. How many tonnes were removed in those two months, and how many is that in one month?\n2. About 60 million tonnes are left. At that speed, how many months is that? How many years?\n3. Your answer is not close to fourteen. Finish this: *The seven years **can't have been** worked out at* \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n4. Now open the RTÉ page. What has to be allowed into Gaza before *seven years* can be true?\n\nA forecast often has an *if* inside it. When a report repeats the number and drops the *if*, the number is no longer the same number.\n\n### 4.6 *Collapse*: a verb with nobody in it\n\nLesson 9 showed you how the passive can leave the doer out. A few verbs do it with no passive at all: *collapse*, *fall*, *crack*, *break*. *The building collapsed* is correct and complete, and there is nobody in it. The passage does this:\n\n> This street did not simply **collapse**. **Israeli attacks** destroyed it.\n\nThe first sentence has no doer. The second puts the doer first. In each sentence below, is there **no doer to name**, or has a doer been **left out**?\n\n1. An old wall collapsed in last night's wind.\n2. Thousands of buildings collapsed during the war.\n3. The shelf fell because it was loose.\n4. The road was closed for two months.\n\n### 4.7 A sentence to keep\n\nLesson 9 gave you *about … according to … not verified*. Here is its partner, for two sources that do not agree:\n\n> **According to** the UN, one million tonnes had been removed by September, **but** a newspaper wrote 907,000. Somebody **must have** changed tons into tonnes, **because** one million American tons is 907,000 tonnes.\n\n| Piece | What it does |\n|---|---|\n| *according to … but …* | puts the two sources side by side, each with its name |\n| *must have* / *might have* / *can't have* | says how sure you are, and says that this part is yours |\n| *because …* | shows the evidence, so that the reader can disagree with you |\n\nWrite one more sentence like this about the 57 million and the 61 million. Be careful with the modal: how sure can you really be?\n"
+  },
+  {
+   "number": "07",
+   "slug": "comprehension",
+   "title": "Comprehension",
+   "minutes": 45,
+   "sheet": true,
+   "audio": true,
+   "markdown": "### Part A — Multiple choice\n\n> Ten questions, eight types — the same set as every lesson since Lesson 5.\n\n**1. (Factual)** How did Hala know which part of the street was safe?\n\n- A. An old neighbour walked in front of her.\n- B. The crusher had already cleared a path.\n- C. It was marked on the list she had been given.\n- D. The team that checked it had painted a white line.\n\n**2. (Factual)** Why did Hala photograph the cracked wall from the far end of the street?\n\n- A. It was too long to fit into one picture.\n- B. It could collapse at any time.\n- C. The mine-action team was still working beside it.\n- D. She had already photographed it from close up.\n\n**3. (Negative factual)** According to the passage, all of the following were lying in the two piles EXCEPT\n\n- A. a layer of thick bricks.\n- B. a wooden shovel with a long handle.\n- C. a box of screws.\n- D. dozens of small drawers.\n\n**4. (Vocabulary in context)** The word \"reading\" in *started reading them* is closest in meaning to\n\n- A. working out what they could tell her.\n- B. saying their numbers aloud.\n- C. looking for words painted on them.\n- D. writing about them in a report.\n\n**5. (Reference)** In the sentence *It is a fair question, and the answer was that it had not waited*, the second \"it\" refers to\n\n- A. the crusher.\n- B. the question.\n- C. the street.\n- D. the map.\n\n**6. (Inference)** It can be inferred from the passage that if the old man had not walked past,\n\n- A. pile nine would have been recorded as a school.\n- B. the box for pile nine would probably have stayed empty.\n- C. the crusher would have come on Tuesday.\n- D. Hala would have written *pharmacy* on the form.\n\n**7. (Sentence insertion)** Look at the four letters **[A] [B] [C] [D]** in the passage. Where would this sentence best fit?\n\n> *Nobody, though, maps a street before it is safe to stand in it.*\n\n- A. At **[A]**\n- B. At **[B]**\n- C. At **[C]**\n- D. At **[D]**\n\n**8. (Purpose of a paragraph)** Why does the writer include the old man and his one word?\n\n- A. To show that Hala had done the survey carelessly.\n- B. To show that the neighbours were against the map.\n- C. To explain why the shop had closed.\n- D. To show that memory can answer what the evidence could not.\n\n**9. (Purpose of the whole passage)** What is the writer's main purpose in the whole passage?\n\n- A. To explain how a crushing machine works.\n- B. To argue that rubble should not be recycled.\n- C. To show why a street should be mapped before it is crushed.\n- D. To describe the morning a mine-action team checked a street.\n\n**10. (The writer's attitude)** Which word best describes the writer's attitude towards the crusher?\n\n- A. Hostile.\n- B. Balanced.\n- C. Bored.\n- D. Amused.\n\n### Part C — Fill in the blanks\n\nUse these words. There are **two extra words** you will not need.\n\n> *steel · survey · evidence · corridor · collapse · layer · shelf · foundation · crack*\n\n1. One wall was still standing, with a \\_\\_\\_\\_\\_\\_\\_\\_ running from top to bottom.\n2. Pile four was a wall lying flat, a \\_\\_\\_\\_\\_\\_\\_\\_ of thick bricks, black on one side only.\n3. She could still see the \\_\\_\\_\\_\\_\\_\\_\\_ of the building that had stood at pile nine.\n4. Between the two longest lines on the ground ran a \\_\\_\\_\\_\\_\\_\\_\\_ less than a metre wide.\n5. Loose in the dust lay a long \\_\\_\\_\\_\\_\\_\\_\\_ and dozens of small drawers.\n6. The workers pulled out the \\_\\_\\_\\_\\_\\_\\_\\_ before the rubble went into the machine.\n7. Rubble is also \\_\\_\\_\\_\\_\\_\\_\\_, and a crusher keeps no notes.\n\n### Part D — Summary\n\nWrite the passage in **two sentences only**.\n\n> Sentence 1 — what Hala worked out about one of the two piles, with the evidence and *must have* or *can't have*: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_  \n> Sentence 2 — why the map comes before the crusher, with one short clause like *rubble sorted by hand*: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n",
+   "segments": [
+    {
+     "say": "Comprehension, part A. You will hear each question and its four answers. Mark your answer in the silence. You may read the passage while you listen.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Question one. How did Hala know which part of the street was safe?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "A. An old neighbour walked in front of her.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "B. The crusher had already cleared a path.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "C. It was marked on the list she had been given.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "D. The team that checked it had painted a white line.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "pause": 8
+    },
+    {
+     "say": "Question two. Why did Hala photograph the cracked wall from the far end of the street?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "A. It was too long to fit into one picture.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "B. It could collapse at any time.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "C. The mine-action team was still working beside it.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "D. She had already photographed it from close up.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "pause": 8
+    },
+    {
+     "say": "Question three. According to the passage, all of the following were lying in the two piles EXCEPT",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "A. a layer of thick bricks.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "B. a wooden shovel with a long handle.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "C. a box of screws.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "D. dozens of small drawers.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "pause": 8
+    },
+    {
+     "say": "Question four. In the words, started reading them, the word \"reading\" is closest in meaning to",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "A. working out what they could tell her.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "B. saying their numbers aloud.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "C. looking for words painted on them.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "D. writing about them in a report.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "pause": 8
+    },
+    {
+     "say": "Question five. In the sentence, It is a fair question, and the answer was that it had not waited, the second \"it\" refers to",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "A. the crusher.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "B. the question.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "C. the street.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "D. the map.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "pause": 8
+    },
+    {
+     "say": "Question six. It can be inferred from the passage that if the old man had not walked past,",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "A. pile nine would have been recorded as a school.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "B. the box for pile nine would probably have stayed empty.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "C. the crusher would have come on Tuesday.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "D. Hala would have written pharmacy on the form.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "pause": 8
+    },
+    {
+     "say": "Question seven. Look at the four letters A, B, C and D in the passage. Where would this sentence best fit?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "Nobody, though, maps a street before it is safe to stand in it.",
+     "voice": "reader"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "pause": 12
+    },
+    {
+     "say": "Question eight. Why does the writer include the old man and his one word?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "A. To show that Hala had done the survey carelessly.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "B. To show that the neighbours were against the map.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "C. To explain why the shop had closed.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "D. To show that memory can answer what the evidence could not.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "pause": 8
+    },
+    {
+     "say": "Question nine. What is the writer's main purpose in the whole passage?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "A. To explain how a crushing machine works.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "B. To argue that rubble should not be recycled.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "C. To show why a street should be mapped before it is crushed.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "D. To describe the morning a mine-action team checked a street.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "pause": 8
+    },
+    {
+     "say": "Question ten. Which word best describes the writer's attitude towards the crusher?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 1
+    },
+    {
+     "say": "A. Hostile.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "B. Balanced.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "C. Bored.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "say": "D. Amused.",
+     "voice": "reader"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "pause": 8
+    },
+    {
+     "say": "This is the end of part A. Parts C and D are on the sheet. Do them when the track has finished.",
+     "voice": "narrator"
+    }
+   ]
+  },
+  {
+   "number": "08",
+   "slug": "true-false",
+   "title": "True or false",
+   "minutes": 15,
+   "sheet": true,
+   "audio": true,
+   "markdown": "### Part B — True / False\n\nWrite **T** or **F**. If it is false, write the sentence correctly.\n\n1. Hala was the first person to go into the street. \\_\\_\\_\\_\n2. Hala photographed the cracked wall from the far end of the street. \\_\\_\\_\\_\n3. The list Hala had been given was right about pile nine. \\_\\_\\_\\_\n4. The crusher can take rubble with the steel still in it. \\_\\_\\_\\_\n5. By September, less than two per cent of the estimated rubble had been removed. \\_\\_\\_\\_\n6. Making the map delayed the road by two days. \\_\\_\\_\\_\n",
+   "segments": [
+    {
+     "say": "Part B. True or false. Write T or F for each sentence. If it is false, say the correct sentence aloud.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "One. Hala was the first person to go into the street.",
+     "voice": "reader"
+    },
+    {
+     "pause": 7
+    },
+    {
+     "say": "Two. Hala photographed the cracked wall from the far end of the street.",
+     "voice": "reader"
+    },
+    {
+     "pause": 7
+    },
+    {
+     "say": "Three. The list Hala had been given was right about pile nine.",
+     "voice": "reader"
+    },
+    {
+     "pause": 7
+    },
+    {
+     "say": "Four. The crusher can take rubble with the steel still in it.",
+     "voice": "reader"
+    },
+    {
+     "pause": 7
+    },
+    {
+     "say": "Five. By September, less than two per cent of the estimated rubble had been removed.",
+     "voice": "reader"
+    },
+    {
+     "pause": 7
+    },
+    {
+     "say": "Six. Making the map delayed the road by two days.",
+     "voice": "reader"
+    },
+    {
+     "pause": 7
+    },
+    {
+     "say": "This is the end of part B.",
+     "voice": "narrator"
+    }
+   ]
+  },
+  {
+   "number": "09",
+   "slug": "speaking",
+   "title": "Speaking",
+   "minutes": 25,
+   "sheet": true,
+   "audio": true,
+   "markdown": "### 6.1 Speaking (record each answer, 45 seconds)\n\n1. Tell the story of Hala's two days in your own words. For each pile, say what she saw **first**, and then what it **must have been** or **can't have been**. Use at least three deductions.\n2. Look around the room you are in, or think of a classroom or a shop that you know well. Choose three things in it. What could a stranger work out from them about the people who use the room? Give the evidence and then the conclusion, three times.\n3. The road today, or the map first? Give the best reason on **each** side. Then say which one you would choose, and what would change your mind.\n\n**Useful sentence starters:**\n\n- *There is a \\_\\_\\_\\_ on the shelf, so somebody must have \\_\\_\\_\\_.*\n- *It can't have been \\_\\_\\_\\_, because \\_\\_\\_\\_.*\n- *It might have been \\_\\_\\_\\_, or it might have been \\_\\_\\_\\_. I cannot tell.*\n- *The chairs are arranged in \\_\\_\\_\\_, so \\_\\_\\_\\_.*\n- *The best reason for \\_\\_\\_\\_ is \\_\\_\\_\\_, but once \\_\\_\\_\\_, nobody can \\_\\_\\_\\_.*\n",
+   "segments": [
+    {
+     "say": "Speaking practice. Record your answer to each question. Speak for forty-five seconds, and do not stop to correct yourself.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Question one. Tell the story of Hala's two days in your own words. For each pile, say what she saw first, and then what it must have been, or can't have been. Use at least three deductions.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 45
+    },
+    {
+     "say": "Question two. Look around the room you are in, or think of a classroom or a shop that you know well. Choose three things in it. What could a stranger work out from them about the people who use the room? Give the evidence, and then the conclusion.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 45
+    },
+    {
+     "say": "Question three. The road today, or the map first? Give the best reason on each side. Then say which one you would choose, and what would change your mind.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 45
+    },
+    {
+     "say": "This is the end of the speaking practice.",
+     "voice": "narrator"
+    }
+   ]
+  },
+  {
+   "number": "10",
+   "slug": "writing",
+   "title": "Writing: Who Was Here?",
+   "minutes": 35,
+   "sheet": true,
+   "audio": false,
+   "markdown": "### 6.2 Writing — \"Who Was Here?\" (10–12 sentences)\n\nChoose a place you know well and can look at safely: a desk, a kitchen table, a classroom after the last lesson, a seat on a bus, or an old photograph. **Do not go near a damaged building for this.** Write what you can see, and then what must have happened there. The place is ordinary. The thinking is the exercise.\n\n**Model answer (copy the shape, change the words):**\n\n> This is the desk by the window in the reading room, at eight in the morning. There are three paper cups on it, and all three are dry inside, so somebody must have worked here until late last night. A ruler is lying next to a pencil sharpened at both ends. The page under them is covered in small squares. The person might have been an engineer, or might have been a teacher planning a lesson. It can't have been my friend Rima, because she never uses a pencil and she hates coffee. A book lying open on the chair shows a bridge drawn from four sides. So it must have been an engineering student, and the exam must have been close. One leg of the desk is loose, and there is a folded bus ticket under it. I do not have to guess about that, because I put it there myself on Sunday. The volunteer who arranges the desks could tell me the student's name, but I have not asked her yet.\n\nCount the kinds of sentence in it. Some give **evidence** (*there are three paper cups*). Some give a **conclusion**, and the modal says how strong it is. One of them says **I do not have to guess**, because the writer knows. And the last one names the person who could turn *must have been* into *was*.\n\n**Checklist before you send it:**\n\n- [ ] I gave the **evidence** before every conclusion.\n- [ ] I used ***must have*** at least **twice**, and ***can't have*** at least **once**.\n- [ ] I used ***might have*** with **two** possibilities, because one *might* alone is only a guess.\n- [ ] I used at least **two** short clauses like *a pencil **sharpened** at both ends* and *a book **lying** open*.\n- [ ] I said one thing that I **know**, in a plain past tense, with no modal.\n- [ ] I ended with somebody who could tell me the answer.\n- [ ] No *must had*, no *must of*, no *mustn't have*.\n- [ ] I used at least **4 new words** from Session 2, and at least **2 words** from Lesson 12 (*volunteer, corridor, loose, shelf, arrange*).\n"
+  },
+  {
+   "number": "11",
+   "slug": "review",
+   "title": "Review and self-report",
+   "minutes": 30,
+   "sheet": true,
+   "audio": true,
+   "markdown": "### 7.1 Listen again (no text)\n\n1. Why could Hala not fill in the box for pile nine by herself, and who could?\n2. The passage gives an order in four short words. What are the four words, and what is lost if the last one comes first?\n\n### 7.2 Mini-quiz (12 marks)\n\n1. After *must have*, *might have* and *can't have* comes the \\_\\_\\_\\_\\_\\_\\_\\_\n2. Put these in order, from *almost certainly not* to *almost certainly*: *might have been · must have been · can't have been* \\_\\_\\_\\_\\_\\_\\_\\_\n3. Correct it: *It must had been a bakery.* \\_\\_\\_\\_\\_\\_\\_\\_\n4. *It must have been a school.* What is the opposite? \\_\\_\\_\\_\\_\\_\\_\\_\n5. *had to* or *must have*? *The rule was clear, so everybody \\_\\_\\_\\_\\_\\_\\_\\_ (wear) a mask.*\n6. Make it short: *the wall that was facing the road* \\_\\_\\_\\_\\_\\_\\_\\_\n7. Make it short: *rubble that has been sorted by hand* \\_\\_\\_\\_\\_\\_\\_\\_\n8. You hear *it-musta-bin-a-SHOP*. Write it in full. \\_\\_\\_\\_\\_\\_\\_\\_\n9. *rubble, debris, evidence*: which of them can take a plural *s*? \\_\\_\\_\\_\\_\\_\\_\\_\n10. Write one sentence with **evidence** and one with **foundation**.\n11. A **shelf** is **loose**, and it is covered in dust except for one clean square. Write two conclusions, one with *must have* and one with *might have*. \\_\\_\\_\\_\\_\\_\\_\\_\n12. Tell the story of pile nine in two sentences, from memory.\n\n### 7.3 Lesson 14 self-report\n\n| Question | Answer |\n|---|---|\n| Minutes studied this week | |\n| Hardest part (listening / reading / vocabulary / grammar / the news part / speaking / writing) | |\n| Which can I now use without thinking: *must have*, *might have*, *can't have*? | |\n| When I hear *might* and *might have*, can I tell them apart? Always / usually / only if I hear it twice / not yet | |\n| Words from Lesson 12 I had forgotten | |\n| **Was the passage the right length?** Lessons 13 to 15 are about six hundred words each. Longer, the same, or shorter? | |\n| Was the subject of this lesson too close this week? Say so plainly if it was. | |\n| One thing I want to repeat next week | |\n",
+   "segments": [
+    {
+     "say": "Review. Listen to the passage once more if you need it, and then answer these two questions with no text in front of you.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "Question one. Why could Hala not fill in the box for pile nine by herself, and who could?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 15
+    },
+    {
+     "say": "Question two. The passage gives an order in four short words. What are the four words, and what is lost if the last one comes first?",
+     "voice": "narrator"
+    },
+    {
+     "pause": 15
+    },
+    {
+     "say": "This is the end of the review.",
+     "voice": "narrator"
+    }
+   ]
+  },
+  {
+   "number": "12",
+   "slug": "answer-key",
+   "title": "Answer key and teacher notes",
+   "minutes": 10,
+   "sheet": true,
+   "audio": false,
+   "css_id": "answer-key",
+   "markdown": "**Listening:** L1 — photograph every pile, give it a number and mark it on a map; the crusher was coming on Thursday · L2 — a mine-action team; they left a white line painted along the part that was safe · L3 — a bakery; thick bricks that were black on one side only, and a wooden shovel with a very long handle · L4 — an old man walking past; he had bought six buttons there for his wedding suit\n\n**1.3 (second time):** the three sentences are *It must have been a bakery*, *It can't have been a school* and *It might have been a pharmacy* (or *a shop selling screws*). The two numbers are **one million** tonnes, which is what has been removed, and **61 million** tonnes, which is the estimate of all the rubble.\n\n**Part A (MCQ):** 1-D · 2-B · 3-C · 4-A · 5-C · 6-B · 7-A · 8-D · 9-C · 10-B\n\n*Why 1 is* **D**: the team *painted a white line along the part that was safe*. **A** borrows the old man, who came later and stayed behind the line. **B** is the wrong way round: the crusher came two days after her. **C** borrows the list, which said *school* and nothing about safety.\n\n*Why 2 is* **B**: the sentence before and after the photograph belong together: *It could collapse at any time, so she photographed it from the far end of the street*. The word *so* is the whole answer. **A**, **C** and **D** are not in the passage, and **D** would break the rule she works by.\n\n*Why 3 is* **C**: there were no screws. *A shop selling screws* is one of Hala's guesses, and it comes after *might have been*. **A** and **B** are in pile four and **D** is in pile nine. This question tests today's grammar: a thing after *might have been* was never seen.\n\n*Why 4 is* **A**: the next lines show her doing it. She looks at bricks and a shovel, and works out a bakery. **B** is the trap, because *read* can mean *say aloud*. **C** is close to the ordinary meaning of *read*, but the only painted things are the numbers on the drawers, and she does not get her answers from them. **D** is *writing*, which is another job.\n\n*Why 5 is* **C**: the neighbours asked why the **street** should wait, and the answer is that the street had not waited. **A**, the crusher, is in the next sentence, and it was working somewhere else. **B**, the question, is what the first *It* in the sentence means, so be careful: the same word points at two different things in one line. **D**, the map, was being made at the time.\n\n*Why 6 is* **B**: Hala had two possibilities and *left the box on the form empty, because* might *is not an answer*. Only the old man changed that. **A** is the trap: the list said *school*, but Hala had already worked out that it can't have been one. **C** has nothing to do with him. **D** is one of her two guesses, and she did not write a guess on the form.\n\n*Why 7 is* **[A]**: the first paragraph ends with a job that *sounds simple*, and *though* in the new sentence answers that. The next words, *She was not the first to arrive*, explain who made it safe. At **[B]** the safety is finished and the subject is what the piles can say. At **[C]** it is Thursday and the crusher is already there. **[D]** is tempting, because that paragraph gives the order *check, map, sort, crush*. But it opens with *But rubble is also evidence*, which answers the paragraph about the useful crusher, and the new sentence would come between them.\n\n*Why 8 is* **D**: the paragraph moves from *might have been* twice, to an empty box, to a man who bought six buttons there. **A** is wrong because Hala does the careful thing and leaves the box empty. **B** mixes him up with the neighbours of a later paragraph, and they only asked a question. **C** is never explained.\n\n*Why 9 is* **C**: the passage spends one half on what the piles can say and the other half on a road that people need, and it brings them together in *the order matters: check, map, sort, crush*. **A** is part of one paragraph. **B** is the opposite of *hard not to like*. **D** is one paragraph near the beginning.\n\n*Why 10 is* **B, balanced**: the writer says that it was *hard not to like* the crusher and gives the numbers that show the need, and then says what it cannot do: *a crusher keeps no notes*. **A is the trap.** A reader who remembers only paragraph six will choose *hostile*, but the last paragraph is about a dry lane and people carrying bread. **C** and **D** do not fit a writer who weighs both sides this carefully.\n\n**Part B (True/False):**\n\n1. F — A mine-action team had checked it before anybody else was allowed in.\n2. T\n3. F — It said *school*, and the corridor was much too narrow. It was a button shop.\n4. F — It takes only rubble that has been sorted, so the workers pulled the steel out first.\n5. T\n6. F — The street had not waited. During those two days the crusher was busy somewhere else.\n\n**Part C (Fill in the blanks):** 1. crack · 2. layer · 3. foundation · 4. corridor · 5. shelf · 6. steel · 7. evidence\n\n*(Extra words: survey, collapse)*\n\n**Part D (Summary), one possible answer:** *The bricks were black on one side only and there was a baker's shovel beside them, so pile four must have been a bakery. A map made before the crusher comes keeps what the wall could say, because nobody can ask anything of a wall crushed to the size of an olive.*\n\n**2.4 A (Opposites):** 1. stay standing · 2. leave in place · 3. mix up · 4. throw away · 5. a guess\n\n**2.4 B (Odd one out):** 1. survey (the others are building materials) · 2. arrange (the others are ways in which a thing breaks) · 3. volunteer (the others are parts of a building; a volunteer is a person)\n\n**2.4 C:** 1. rubble is the broken stone, brick and concrete of a building; debris is broken pieces of any kind, so all rubble is debris and not all debris is rubble · 2. something you can see or find that helps you decide what is true, for example a warm kettle · 3. things may fall off it, so somebody should fix it, or take the things down first\n\n**Come back to (*-ing* or past participle):** 1. burned (or burnt) · 2. checking · 3. crushed · 4. standing\n\n**3.8 A:** 1. must have been · 2. might have held, might have held · 3. can't have used · 4. can't have taken · 5. must have painted\n\n**3.8 B:** 1. The wall must have collapsed in the night. · 2. Somebody might have removed the door. (*The door might have been removed* is also right.) · 3. The crusher can't have come on Tuesday. · 4. This pile must have been sorted by hand.\n\n**3.8 C:** 1. had to stay · 2. must have swept · 3. should have mapped · 4. had to walk\n\n**3.8 D:** 1. a crack running from top to bottom · 2. buttons arranged by colour · 3. a volunteer carrying a notebook · 4. loose bricks lying in the corridor · 5. the debris recycled in December\n\n**3.8 E:** 1. *must had* → must **have** been · 2. *mustn't* → **can't** have been · 3. *marking* → **marked**: somebody marked the path · 4. *faced* → **facing**; the verb of this sentence is *was* · 5. It **was** a bakery. You bought bread there, so there is nothing to work out\n\n**3.8 F, for example:** 1. There are three mirrors, three high chairs and a broom, so this must have been a hairdresser's. · 2. There are forty wheels and no bicycles, so it might have been a repair shop, or somebody might have collected parts there. · 3. One square is clean, so that part of the shelf can't have been empty for long: something must have stood there until a day or two ago.\n\n**3.9 tests (part 05):** First test — 1. might · 2. might have · 3. might have · 4. might · 5. might have · 6. might. Second test — 7. almost certain that it was · 8. almost certain that it was not · 9. not sure\n\n**4.3 (two figures for one pile).** The table: Oct 2025 — 55 (spoken) and 61 (from satellite pictures) · Dec 2025 — 57.5 · Apr 2026 — 61.\n\nMost people's first guess is that the pile grew by four million tonnes between May and October. The table does not agree. The 61 million was already there in October 2025, and it was there again in April 2026, before the 57. So:\n\n1. *The pile **can't have** become smaller and then grown again.* Even by September 2026 only about one million tonnes had been removed, and the figures move by four.\n2. *The UN **must have** had more than one estimate in use at the same time.*\n3. *The two figures **might have** come from different satellite pictures, or they **might have** counted different things.* None of the pages says which, so *might* is as far as you can honestly go.\n\nIt is also true that the total has grown since the early estimates: Arab News says that they began at about 40 million in the summer of 2024. So the pile **might have** grown a little this year as well. But growth alone cannot explain a number that was there before the smaller one.\n\n**4.4 (a number with a secret):** 1. 907,000 tonnes · 2. *Somebody must have read \"one million tons\" as American tons and changed it into tonnes.* · 3. the first text the newspaper worked from, or a note from the person who did the sum. Until then it is a very strong deduction and not a fact, because no report says that this is what happened. (The UN normally counts in metric tonnes. If it did so here, the change was a mistake and the round number is the right one. That is why the passage uses one million.)\n\n**4.5 (a number that depends on something):** 1. about 370,000 in two months, so about 185,000 in a month · 2. 60,000,000 ÷ 185,000 is about 324 months, or 27 years · 3. *The seven years can't have been worked out at today's speed.* · 4. heavy machinery and a steady supply of fuel. The UN's seven years is a forecast for a Gaza where both can come in freely. (The sum is only rough. The July figure and the September figure come from two different UN offices, and they may not count exactly the same work.)\n\n**4.6 (*collapse*):** 1. no doer to name; it was the wind · 2. left out: in a war, buildings do not collapse by the thousand until somebody attacks them, and a careful writer says who · 3. no doer to name · 4. you cannot tell from the sentence, and that is the answer. Rain can close a road, and so can an order. Ask\n\n**4.7, for example:** *According to UN News there were nearly 57 million tonnes in May, but a UN representative said 61 million in October. The two might have used different estimates, because both numbers had already appeared in 2025.* Only *might* is honest here. With *must*, you would need to know which estimate each of them used.\n\n**Mini-quiz:** 1. past participle · 2. can't have been, might have been, must have been · 3. It must have been a bakery. · 4. It can't have been a school. · 5. had to wear · 6. the wall facing the road · 7. rubble sorted by hand · 8. It must have been a shop. · 9. none of them · 10. teacher judgement · 11. for example: *Something must have stood there until recently. Somebody might have borrowed it.* · 12. teacher judgement\n\n### Teacher Notes {: #teacher-notes }\n\n**What this lesson is, and the line it walks.** It is about the rubble she sees every day, and it is written about what people work out and repair. The passage, the exercises and the pages it links to all stay with buildings, materials and maps, and the lesson leaves the rest of the subject alone on purpose. Some of the reports used here go much further, so they are named in 4.1 and not linked. Hala, the street, the bakery and the button shop are invented. The figures are real, and 4.1 says where each one came from and how sure it is.\n\n**The order in the story is part of the lesson.** The mine-action team goes first, Hala stays on the marked path, and she touches nothing. If you talk about the passage together, keep that order. The writing task sends her to a desk or a kitchen table, and it tells her not to go near a damaged building.\n\n**If the subject is too close this week,** leave the passage and part 06 and do part 10 first. The model answer there teaches the same grammar with three paper cups and a bus ticket. Nothing is lost by coming back to the passage later, and the self-report at 7.3 asks her to say so plainly.\n\n**What changed from Lesson 12, and what did not.** The passage is 597 words, in the band of about six hundred that Lessons 13 to 15 share. The shape is Lesson 9's thirteen parts, because the passage rests on real reporting. The question set has not moved: ten questions, eight types. The new structure is deduction about the past, and the come-back is Lesson 12's relative clause in its short form.\n\n**Why these two belong together.** A deduction needs its evidence in the same sentence, and the short clause is the cheapest way to put it there: *a shovel lying beside them*, *numbers painted by hand*, *a corridor running between two lines*. She will read short clauses in every academic text from now on, and *must have* is how such a text draws a conclusion without claiming too much.\n\n**The one real difficulty.** It is not the form, which never changes. It is **3.5**, where *must have worn*, *had to wear*, *should have worn* and *would have worn* stand side by side. She has met the last three in Lessons 7, 9 and 10, and *must* has meant *it is a rule* since Lesson 7. Ask one question of every sentence she writes with *must have*: *is this about a rule, or about how sure you are?* The other mistake to expect is *mustn't have* for *can't have*, because the opposite looks so natural.\n\n**Why the pronunciation part is the one to protect.** The difference between *it might be* and *it might have been* is one weak <span class=\"ipa\">/əv/</span>, and the difference in meaning is now against then. The first test in 3.9 is exactly that, six times.\n\n**About part 06.** Two UN figures five months apart have an obvious explanation: the pile grew. The older pages show that the UN has used several totals side by side: 55, 57.5 and 61 million in late 2025, and in April 2026 a joint assessment with the World Bank and the European Union gave more than 68 million. So 4.3 lets her make the obvious guess and then test it. The answer she can defend is *might*, and that is the point of the lesson. In 4.4 the evidence really is as strong as it looks, and it is still a deduction.\n\n**A note on spaced recall.** `03-vocabulary.mp3` ends with five Lesson 12 words: *volunteer, corridor, loose, shelf, arrange*. All five are in the passage. All five are also in exercises this time: 2.4, 3.8 A and D, Part C, 7.2 and the writing checklist.\n\n**Success criteria for Lesson 14.** The student should be able to:\n\n- answer L1–L4 correctly on the second hearing;\n- choose between *must have*, *might have* and *can't have*, and give the evidence for the choice;\n- say *was*, with no modal, when she knows;\n- keep *must have* apart from *had to* and *should have*;\n- never write *must had*, *must of* or *mustn't have*;\n- shorten a clause with *-ing* or a past participle, and say why she chose that one;\n- hear *might* against *might have* at normal speed;\n- compare two figures for one thing, and say what can and cannot be concluded;\n- use 10 of the 14 key words in sentences of her own.\n\n**If it is too easy:** add *must have been* + *-ing* (*somebody must have been waiting here*), and *needn't have* against *didn't need to*.\n**If it is too hard:** teach 3.1 to 3.4 this week, and leave the short clauses for the start of the next lesson. In part 06, do 4.1 and 4.4 only.\n\n**Where the course is now.** This is the second of three lessons about life in Gaza now. Lesson 13 is about worn banknotes and phone wallets, and Lesson 15 is about going back to a lecture hall. Lesson 14's words are due back in Lesson 16. Read the length question at 7.3 together with the same question in the lessons on either side: three answers at six hundred words are enough to decide what comes next.\n"
+  },
+  {
+   "number": "13",
+   "slug": "passage-slow",
+   "title": "The passage, read slowly",
+   "minutes": 15,
+   "sheet": false,
+   "audio": true,
+   "segments": [
+    {
+     "say": "Slow version. The passage, read slowly, one time.",
+     "voice": "narrator"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "The crusher was coming on Thursday, which gave Hala two days to read a street. She is an engineering student and a volunteer on a survey team, and her job sounds simple. Photograph every pile of rubble, give it a number, and mark it on a map: this one is concrete, that one is mostly tiles.\n\nShe was not the first to arrive. Before anybody else was allowed in, a mine-action team had checked the street metre by metre and painted a white line along the part that was safe. Hala kept to the path marked by that line. She wore a mask, carried a phone and a notebook, and touched nothing. One wall facing the road was still standing, with a crack running from top to bottom. It could collapse at any time, so she photographed it from the far end of the street.\n\nBy noon she had stopped counting the piles and started reading them. Pile four was a wall lying flat, a layer of thick bricks, black on one side only, and beside it lay a wooden shovel with a handle longer than Hala. Nobody bakes for one family with that. It must have been a bakery. Pile nine was harder. The list she had been given said school, but she could still see the lines of the foundation, and between the two longest ran a corridor less than a metre wide. A school corridor has to hold a whole class at once. It can't have been a school. Somebody might have copied the wrong line.\n\nWhat was it, then? Loose in the dust lay a long shelf and dozens of small drawers, each with a number painted by hand. It might have been a pharmacy. It might have been a shop selling screws. Hala wrote both in her notebook and left the box on the form empty, because might is not an answer. Then an old man walking past stopped at the white line and said one word. \"Buttons.\" He had bought six there for his wedding suit. The owner had arranged them by colour.\n\nOn Thursday the crusher came, and it was hard not to like it. It takes only rubble sorted by hand, so workers in gloves pulled out the steel first. Then the machine crushed the bakery wall into pieces the size of an olive, and by evening they lay flat across a lane that had been a lake since the last rain. In the first half of December alone, the UN Development Programme used more than 14,000 tonnes of recycled debris for winter work in Gaza. In September it had announced the first million tonnes removed, out of an estimated 61 million. That is less than two per cent.\n\nBut rubble is also evidence, and a crusher keeps no notes. A wall can say what a building was and what happened to it. This street did not simply collapse. Israeli attacks destroyed it, and the form has a line for that too. Once the wall is crushed, nobody can ask it anything. So the order matters: check, map, sort, crush. Some neighbours asked why a cold, wet street should wait for photographs. It is a fair question, and the answer was that it had not waited. For those two days the crusher was busy somewhere else.\n\nThe lane is dry now. People cross it with bread and shopping and do not look down, which is what a road is for. Under their feet is a layer of small broken stones, and nothing about them says bakery. Hala's map does.",
+     "voice": "slow"
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "This is the end of the slow version.",
+     "voice": "narrator"
+    }
+   ]
+  }
+ ]
+}
