@@ -90,6 +90,10 @@ The figure is in the table with that warning, and not in the story.
   workers filled their caches together. `scripts/dev-server.py` keeps Python's default
   queue of five waiting connections, and the worker does not ask for a file twice. Neither
   was changed here.
+- After Lessons 13 and 14 were merged in, `refresh_app.py` was run while `app/catalog.json`
+  was still marked as a conflict. Git lists a conflicted file three times, so `sw.js` listed
+  it three times and its check failed. **After a merge, `git add` the resolved files first,
+  and only then run `refresh_app.py`.**
 
 ## For the README
 

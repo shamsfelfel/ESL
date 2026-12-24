@@ -26,7 +26,7 @@
    that ships changes. A rebuild that changes nothing keeps the name,
    and this file stays byte-identical, so an installed reader
    re-downloads nothing: there are no timestamps in here on purpose. */
-var CACHE = 'esl-98c926e27f25';
+var CACHE = 'esl-d6546bd8d8a8';
 
 /* THE INVARIANT ON THIS ORIGIN.
 
@@ -64,8 +64,6 @@ var PRECACHE = [
   "app/app.css",
   "app/app.js",
   "app/catalog.json",
-  "app/catalog.json",
-  "app/catalog.json",
   "app/icons/icon-192.png",
   "app/icons/icon-512.png",
   "app/icons/maskable-512.png",
@@ -82,8 +80,6 @@ var HASHES = [
   '2bd5f4f379f6',
   'ac6ff71be952',
   'eca3cd7c62a0',
-  'ee8dc7018ff3',
-  'ee8dc7018ff3',
   'ee8dc7018ff3',
   '7660dac79c84',
   '0d6dccd7de43',
